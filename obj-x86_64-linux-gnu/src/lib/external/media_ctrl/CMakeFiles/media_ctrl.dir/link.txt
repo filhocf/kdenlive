@@ -1,2 +1,0 @@
-/usr/bin/ar qc ../../../../lib/libmedia_ctrl.a CMakeFiles/media_ctrl.dir/media_ctrl_autogen/mocs_compilation.cpp.o CMakeFiles/media_ctrl.dir/mediactrl.c.o
-/usr/bin/ranlib ../../../../lib/libmedia_ctrl.a

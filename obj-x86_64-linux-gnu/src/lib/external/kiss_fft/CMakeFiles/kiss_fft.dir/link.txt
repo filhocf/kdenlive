@@ -1,2 +1,0 @@
-/usr/bin/ar qc ../../../../lib/libkiss_fft.a CMakeFiles/kiss_fft.dir/kiss_fft_autogen/mocs_compilation.cpp.o CMakeFiles/kiss_fft.dir/kiss_fft.c.o CMakeFiles/kiss_fft.dir/kiss_fftr.c.o
-/usr/bin/ranlib ../../../../lib/libkiss_fft.a

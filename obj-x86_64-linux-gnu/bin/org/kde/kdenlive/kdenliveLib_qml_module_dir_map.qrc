@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="/qt/qml/org/kde/kdenlive">/tmp/kdenlive-26.04.0/obj-x86_64-linux-gnu/bin/org/kde/kdenlive</file>
-
-  </qresource>
-</RCC>
