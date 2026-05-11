@@ -1,0 +1,4 @@
+kdenlive source: maybe-not-arch-all-binnmuable kdenlive -> kdenlive-data
+kdenlive source: upstream-metadata-file-is-missing
+kdenlive source: inconsistent-appstream-metadata-license data/org.kde.kdenlive.appdata.xml (cc0-1.0 != gpl-2+) [debian/copyright]
+kdenlive source: very-long-line-length-in-source-file *

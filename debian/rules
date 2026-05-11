@@ -1,0 +1,23 @@
+#!/usr/bin/make -f
+
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+EXTRAFLAGS := -DBUILD_TESTING=OFF -DFETCH_OTIO=OFF
+ifeq ($(DEB_BUILD_ARCH_OS),kfreebsd)
+	EXTRAFLAGS := -DNO_JOGSHUTTLE=YES
+endif
+
+%:
+	dh $@ --with kf6
+
+override_dh_auto_configure:
+	dh_auto_configure -Skf6 -- $(EXTRAFLAGS)
+
+override_dh_install:
+	dh_install
+	rm -rf $(CURDIR)/debian/kdenlive-data/usr/share/doc/Kdenlive/
+
+override_dh_missing:
+	dh_missing --list-missing
+
+override_dh_auto_test:

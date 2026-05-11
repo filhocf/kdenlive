@@ -1,0 +1,3 @@
+kdenlive-data: duplicate-files usr/share/doc/HTML/ca/kdenlive/kdenlive_quickstart-timeline-clips.png usr/share/doc/HTML/uk/kdenlive/kdenlive_quickstart-timeline-clips.png
+kdenlive-data: package-contains-documentation-outside-usr-share-doc [usr/share/kdenlive/scripts/*
+kdenlive-data: package-contains-documentation-outside-usr-share-doc [usr/share/kdenlive/transitions/*

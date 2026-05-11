@@ -1,0 +1,105 @@
+Source: kdenlive
+Section: video
+Maintainer: Patrick Matthäi <pmatthaei@debian.org>
+Homepage: https://kdenlive.org/
+Standards-Version: 4.7.3
+Build-Depends: debhelper-compat (= 13),, qt6-websockets-dev,
+ appstream,
+ cmake,
+ extra-cmake-modules,
+ ffmpeg,
+ libavformat-dev,
+ libavcodec-dev,
+ libswresample-dev,
+ libavutil-dev,
+ libkddockwidgets-qt6-dev,
+ libkf6archive-dev,
+ libkf6bookmarks-dev,
+ libkf6config-dev,
+ libkf6configwidgets-dev,
+ libkf6coreaddons-dev,
+ libkf6crash-dev,
+ libkf6dbusaddons-dev,
+ libkf6declarative-dev,
+ libkf6doctools-dev,
+ libkf6filemetadata-dev,
+ libkf6guiaddons-dev,
+ libkf6iconthemes-dev,
+ libkf6kio-dev,
+ libkf6newstuff-dev,
+ libkf6notifications-dev,
+ libkf6notifyconfig-dev,
+ libkf6plotting-dev,
+ libkf6purpose-dev,
+ libkf6textwidgets-dev,
+ libkf6widgetsaddons-dev,
+ libkf6xmlgui-dev,
+ libimath-dev,
+ libopentimelineio-dev,
+ libmlt++-dev (>= 7.28),
+ libmlt-dev (>= 7.28),
+ libqt6networkauth6-dev,
+ libqt6opengl6-dev,
+ libqt6svg6-dev,
+ libv4l-dev,
+ pkgconf,
+ pkg-kde-tools (>= 0.18.11),
+ qt6-multimedia-dev
+
+Package: kdenlive
+Architecture: any
+Depends: ${shlibs:Depends},
+ ${misc:Depends},
+ kdenlive-data (= ${source:Version}),
+ breeze,
+ breeze-icon-theme,
+ ffmpeg,
+ gstreamer1.0-plugins-bad,
+ kded6,
+ kio6,
+ mediainfo,
+ melt,
+ qt6-svg-plugins,
+ qml6-module-org-kde-newstuff,
+ qml6-module-qtquick-controls,
+ qml6-module-qtquick-dialogs,
+ qml6-module-qtquick-layouts,
+ qml6-module-org-kde-desktop,
+ qml6-module-org-kde-kcmutils,
+ qml6-module-qtqml-models
+Recommends: swh-plugins,
+ oxygen-icon-theme,
+ dvgrab,
+ frei0r-plugins,
+ recordmydesktop,
+ dvdauthor,
+ genisoimage
+Suggests: khelpcenter,
+ vlc | xine-ui
+Description: non-linear video editor
+ Kdenlive is a non-linear video editing suite, which supports DV, HDV and many
+ more formats.
+ Its main features are:
+  * Guides and marker for organizing timelines
+  * Copy and paste support for clips, effects and transitions
+  * Real time changes
+  * FireWire and Video4Linux capture
+  * Screen grabbing
+  * Exporting to any by FFMPEG supported format
+
+Package: kdenlive-data
+Architecture: all
+Depends: ${misc:Depends}
+Recommends: kdenlive
+Description: non-linear video editor (data files)
+ Kdenlive is a non-linear video editing suite, which supports DV, HDV and many
+ more formats.
+ Its main features are:
+  * Guides and marker for organizing timelines
+  * Copy and paste support for clips, effects and transitions
+  * Real time changes
+  * FireWire and Video4Linux capture
+  * Screen grabbing
+  * Exporting to any by FFMPEG supported format
+ .
+ This package contains the data files for kdenlive.
