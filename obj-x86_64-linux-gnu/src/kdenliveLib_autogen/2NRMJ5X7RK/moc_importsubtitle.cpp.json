@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "ImportSubtitle",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "ImportSubtitle",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ImportSub_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "importsubtitle.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,104 @@
+{
+    "classes": [
+        {
+            "className": "__dummy_AbstractCurveWidget",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "__dummy_AbstractCurveWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 35,
+                    "name": "modified",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "p",
+                            "type": "QPointF"
+                        },
+                        {
+                            "name": "extremal",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 39,
+                    "name": "currentPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "p",
+                            "type": "BPoint"
+                        },
+                        {
+                            "name": "extremal",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 40,
+                    "name": "currentPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "s",
+                            "type": "QSize"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 41,
+                    "name": "resized",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 46,
+                    "name": "slotDeleteCurrentPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 47,
+                    "name": "slotZoomIn",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 48,
+                    "name": "slotZoomOut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 49,
+                    "name": "reset",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "abstractcurvewidget.h",
+    "outputRevision": 69
+}

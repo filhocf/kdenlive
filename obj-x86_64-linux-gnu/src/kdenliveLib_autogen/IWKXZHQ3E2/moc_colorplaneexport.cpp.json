@@ -1,0 +1,52 @@
+{
+    "classes": [
+        {
+            "className": "ColorPlaneExport",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "ColorPlaneExport",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 37,
+                    "name": "slotValidate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 38,
+                    "name": "slotExportPlane",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 39,
+                    "name": "slotColormodeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 40,
+                    "name": "slotUpdateDisplays",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ColorPlaneExport_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "colorplaneexport.h",
+    "outputRevision": 69
+}

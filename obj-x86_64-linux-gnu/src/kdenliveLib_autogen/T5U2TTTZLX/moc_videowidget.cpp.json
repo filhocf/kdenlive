@@ -1,0 +1,589 @@
+{
+    "classes": [
+        {
+            "className": "VideoWidget",
+            "lineNumber": 53,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 56,
+                    "name": "zoom",
+                    "notify": "zoomChanged",
+                    "read": "zoom",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "float",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "VideoWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "SharedFrame"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 170,
+                    "name": "frameDisplayed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 171,
+                    "name": "frameRendered",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 172,
+                    "name": "imageReady",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 173,
+                    "name": "dragStarted",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "x",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 174,
+                    "name": "seekTo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 175,
+                    "name": "gpuNotSupported",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 176,
+                    "name": "started",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 177,
+                    "name": "paused",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 178,
+                    "name": "playing",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zoomRatio",
+                            "type": "float"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 179,
+                    "name": "zoomChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 10,
+                    "lineNumber": 180,
+                    "name": "monitorPlay",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "minimizeOnly",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 181,
+                    "name": "switchFullScreen",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "isCloned": true,
+                    "lineNumber": 181,
+                    "name": "switchFullScreen",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "eventDelta",
+                            "type": "int"
+                        },
+                        {
+                            "name": "modifiers",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 182,
+                    "name": "mouseSeek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "lineNumber": 183,
+                    "name": "startDrag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QImage"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 184,
+                    "name": "analyseFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 185,
+                    "name": "showContextMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 186,
+                    "name": "lockMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QKeyEvent*"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 187,
+                    "name": "passKeyEvent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "diff",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 188,
+                    "name": "panView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 189,
+                    "name": "reconnectWindow",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 21,
+                    "lineNumber": 149,
+                    "name": "initialize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 22,
+                    "lineNumber": 150,
+                    "name": "beforeRendering",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 23,
+                    "lineNumber": 151,
+                    "name": "renderVideo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "SharedFrame"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 152,
+                    "name": "onFrameDisplayed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "noAudioScrub",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 25,
+                    "lineNumber": 153,
+                    "name": "requestSeek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 26,
+                    "isCloned": true,
+                    "lineNumber": 153,
+                    "name": "requestSeek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zoom",
+                            "type": "float"
+                        },
+                        {
+                            "name": "force",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 27,
+                    "lineNumber": 154,
+                    "name": "setZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zoom",
+                            "type": "float"
+                        }
+                    ],
+                    "index": 28,
+                    "isCloned": true,
+                    "lineNumber": 154,
+                    "name": "setZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "horizontalScrollValue",
+                            "type": "int"
+                        },
+                        {
+                            "name": "horizontalScrollMaximum",
+                            "type": "int"
+                        },
+                        {
+                            "name": "verticalScrollBarWidth",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 29,
+                    "lineNumber": 155,
+                    "name": "setOffsetX",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "verticalScrollValue",
+                            "type": "int"
+                        },
+                        {
+                            "name": "verticalScrollMaximum",
+                            "type": "int"
+                        },
+                        {
+                            "name": "horizontalScrollBarHeight",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 30,
+                    "lineNumber": 156,
+                    "name": "setOffsetY",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zoomIn",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 31,
+                    "lineNumber": 157,
+                    "name": "slotZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 32,
+                    "lineNumber": 158,
+                    "name": "slotZoomReset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 33,
+                    "lineNumber": 159,
+                    "name": "releaseAnalyse",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "play",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "speed",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 34,
+                    "lineNumber": 160,
+                    "name": "switchPlay",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "play",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 35,
+                    "isCloned": true,
+                    "lineNumber": 160,
+                    "name": "switchPlay",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 36,
+                    "lineNumber": 161,
+                    "name": "reloadProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 37,
+                    "lineNumber": 165,
+                    "name": "updateScaling",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 38,
+                    "lineNumber": 167,
+                    "name": "resetAspect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "width",
+                            "type": "int"
+                        },
+                        {
+                            "name": "height",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 39,
+                    "lineNumber": 272,
+                    "name": "resizeVideo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 40,
+                    "lineNumber": 273,
+                    "name": "reconfigure",
+                    "returnType": "int"
+                },
+                {
+                    "access": "private",
+                    "index": 41,
+                    "lineNumber": 274,
+                    "name": "refresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "on",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 42,
+                    "lineNumber": 275,
+                    "name": "switchRecordState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 43,
+                    "lineNumber": 277,
+                    "name": "forceRefreshZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 44,
+                    "lineNumber": 279,
+                    "name": "blankCursor",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQuickWidget"
+                }
+            ]
+        },
+        {
+            "className": "RenderThread",
+            "lineNumber": 290,
+            "object": true,
+            "qualifiedClassName": "RenderThread",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QThread"
+                }
+            ]
+        },
+        {
+            "className": "FrameRenderer",
+            "lineNumber": 307,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "Mlt::Frame"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 315,
+                    "name": "showFrame",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "FrameRenderer",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "SharedFrame"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 320,
+                    "name": "frameDisplayed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 321,
+                    "name": "imageReady",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QThread"
+                }
+            ]
+        }
+    ],
+    "inputFile": "videowidget.h",
+    "outputRevision": 69
+}

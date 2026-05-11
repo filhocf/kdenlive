@@ -1,0 +1,30 @@
+{
+    "classes": [
+        {
+            "className": "StyledDoubleSpinBox",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "StyledDoubleSpinBox",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDoubleSpinBox"
+                }
+            ]
+        },
+        {
+            "className": "StyledSpinBox",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "StyledSpinBox",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSpinBox"
+                }
+            ]
+        }
+    ],
+    "inputFile": "styledspinbox.hpp",
+    "outputRevision": 69
+}

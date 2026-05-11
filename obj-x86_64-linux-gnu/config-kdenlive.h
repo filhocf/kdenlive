@@ -1,0 +1,17 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+#define KDENLIVE_VERSION "26.04.0"
+#define KDENLIVE_FULL_VERSION_STRING "26.04.0 - rev. 958660c"
+
+#define MLT_PREFIX ""
+#define MLT_MIN_MAJOR_VERSION 7
+#define MLT_MIN_MINOR_VERSION 34
+#define MLT_MIN_PATCH_VERSION 1
+
+#define FFMPEG_SUFFIX ""
+
+#define HAVE_MALLOC_H 1
+#define HAVE_PTHREAD_H 1
+
+#endif

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "ProfileTreeModel",
+            "lineNumber": 14,
+            "object": true,
+            "qualifiedClassName": "ProfileTreeModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractTreeModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "profiletreemodel.hpp",
+    "outputRevision": 69
+}

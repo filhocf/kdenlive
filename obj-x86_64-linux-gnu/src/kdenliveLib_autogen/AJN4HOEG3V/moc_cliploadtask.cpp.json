@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "ClipLoadTask",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "ClipLoadTask",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 50,
+                    "name": "taskDone",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractTask"
+                }
+            ]
+        }
+    ],
+    "inputFile": "cliploadtask.h",
+    "outputRevision": 69
+}

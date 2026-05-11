@@ -1,0 +1,59 @@
+{
+    "classes": [
+        {
+            "className": "ClipDurationDialog",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "ClipDurationDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 31,
+                    "name": "slotCheckDuration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 32,
+                    "name": "slotCheckStart",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 33,
+                    "name": "slotCheckCrop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 34,
+                    "name": "slotCheckEnd",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 35,
+                    "name": "accept",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ClipDurationDialog_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "clipdurationdialog.h",
+    "outputRevision": 69
+}

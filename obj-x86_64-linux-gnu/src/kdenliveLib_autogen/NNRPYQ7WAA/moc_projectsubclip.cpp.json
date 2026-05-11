@@ -1,0 +1,37 @@
+{
+    "classes": [
+        {
+            "className": "ProjectSubClip",
+            "lineNumber": 24,
+            "object": true,
+            "qualifiedClassName": "ProjectSubClip",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "img",
+                            "type": "QImage"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 86,
+                    "name": "gotThumb",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractProjectItem"
+                }
+            ]
+        }
+    ],
+    "inputFile": "projectsubclip.h",
+    "outputRevision": 69
+}

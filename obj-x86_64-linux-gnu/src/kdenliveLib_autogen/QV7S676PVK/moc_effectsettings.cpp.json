@@ -1,0 +1,30 @@
+{
+    "classes": [
+        {
+            "className": "ElidedCheckBox",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "ElidedCheckBox",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QCheckBox"
+                }
+            ]
+        },
+        {
+            "className": "EffectSettings",
+            "lineNumber": 34,
+            "object": true,
+            "qualifiedClassName": "EffectSettings",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "effectsettings.h",
+    "outputRevision": 69
+}

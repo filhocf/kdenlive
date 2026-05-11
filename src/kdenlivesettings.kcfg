@@ -1664,4 +1664,18 @@
       <default>true</default>
     </entry>
     </group>
+  <group name="RPC">
+    <entry name="rpcEnabled" type="Bool">
+      <label>Enable RPC server</label>
+      <default>true</default>
+    </entry>
+    <entry name="rpcPort" type="Int">
+      <label>RPC server port</label>
+      <default>9876</default>
+    </entry>
+    <entry name="rpcAuthToken" type="String">
+      <label>RPC authentication token</label>
+      <default></default>
+    </entry>
+  </group>
 </kcfg>

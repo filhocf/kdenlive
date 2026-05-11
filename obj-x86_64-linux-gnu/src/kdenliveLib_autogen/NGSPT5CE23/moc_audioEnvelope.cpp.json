@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "AudioEnvelope",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "AudioEnvelope",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "envelope",
+                            "type": "AudioEnvelope*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 99,
+                    "name": "envelopeReady",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "audioEnvelope.h",
+    "outputRevision": 69
+}

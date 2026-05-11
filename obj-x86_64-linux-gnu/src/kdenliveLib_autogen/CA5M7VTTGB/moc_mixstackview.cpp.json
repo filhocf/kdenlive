@@ -1,0 +1,89 @@
+{
+    "classes": [
+        {
+            "className": "MixStackView",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "MixStackView",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "seekToTransPos",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "roles",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 31,
+                    "name": "durationChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 32,
+                    "name": "updateDuration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 33,
+                    "name": "updatePosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 34,
+                    "name": "slotAlignLeft",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 35,
+                    "name": "slotAlignRight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 36,
+                    "name": "slotAlignCenter",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AssetParameterView"
+                }
+            ]
+        }
+    ],
+    "inputFile": "mixstackview.hpp",
+    "outputRevision": 69
+}

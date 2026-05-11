@@ -1,0 +1,75 @@
+{
+    "classes": [
+        {
+            "className": "AudioCorrelation",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "AudioCorrelation",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 79,
+                    "name": "gotAudioAlignData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "MessageType"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 80,
+                    "name": "displayMessage",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "envelope",
+                            "type": "AudioEnvelope*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 75,
+                    "name": "slotProcessChild",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 76,
+                    "name": "slotAnnounceEnvelope",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "audioCorrelation.h",
+    "outputRevision": 69
+}

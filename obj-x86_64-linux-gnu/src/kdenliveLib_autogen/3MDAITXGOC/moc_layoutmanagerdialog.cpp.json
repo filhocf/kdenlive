@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "LayoutManagerDialog",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "LayoutManagerDialog",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "layoutmanagerdialog.h",
+    "outputRevision": 69
+}

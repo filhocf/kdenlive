@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "InvalidDialog",
+            "lineNumber": 14,
+            "object": true,
+            "qualifiedClassName": "InvalidDialog",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "invaliddialog.h",
+    "outputRevision": 69
+}

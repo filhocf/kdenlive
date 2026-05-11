@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "TransitionHandler",
+            "lineNumber": 33,
+            "object": true,
+            "qualifiedClassName": "TransitionHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "transitionhandler.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,40 @@
+{
+    "classes": [
+        {
+            "className": "JogManager",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "JogManager",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "actionName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "slotDoAction",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 29,
+                    "name": "slotConfigurationChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "jogmanager.h",
+    "outputRevision": 69
+}

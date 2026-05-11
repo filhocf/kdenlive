@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "TranscodeSeek",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "TranscodeSeek",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::TranscodeSeekable_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "transcodeseek.h",
+    "outputRevision": 69
+}

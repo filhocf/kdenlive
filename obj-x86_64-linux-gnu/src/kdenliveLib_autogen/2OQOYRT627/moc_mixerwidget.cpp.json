@@ -1,0 +1,107 @@
+{
+    "classes": [
+        {
+            "className": "MixerWidget",
+            "lineNumber": 34,
+            "object": true,
+            "qualifiedClassName": "MixerWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "std::pair<double,double>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 130,
+                    "name": "gotLevels",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "mute",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 131,
+                    "name": "muteTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "toggled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 132,
+                    "name": "toggleSolo",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 68,
+                    "name": "updateAudioLevel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "recording",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 69,
+                    "name": "setRecordState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "levels",
+                            "type": "QList<qreal>"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 72,
+                    "name": "gotRecLevels",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "mixerwidget.hpp",
+    "outputRevision": 69
+}

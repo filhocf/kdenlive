@@ -1,0 +1,133 @@
+{
+    "classes": [
+        {
+            "className": "NotesPlugin",
+            "lineNumber": 27,
+            "object": true,
+            "qualifiedClassName": "NotesPlugin",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 40,
+                    "name": "slotInsertTimecode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        },
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 42,
+                    "name": "slotReAssign",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        },
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 42,
+                    "name": "slotReAssign",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        }
+                    ],
+                    "index": 3,
+                    "isCloned": true,
+                    "lineNumber": 42,
+                    "name": "slotReAssign",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 44,
+                    "name": "slotInsertText",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 46,
+                    "name": "find",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 48,
+                    "name": "findNext",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 50,
+                    "name": "findPrevious",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 52,
+                    "name": "checkSelection",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "notesplugin.h",
+    "outputRevision": 69
+}

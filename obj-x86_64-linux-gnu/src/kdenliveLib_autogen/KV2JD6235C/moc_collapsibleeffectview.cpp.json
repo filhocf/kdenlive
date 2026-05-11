@@ -1,0 +1,605 @@
+{
+    "classes": [
+        {
+            "className": "CollapsibleEffectView",
+            "lineNumber": 27,
+            "object": true,
+            "qualifiedClassName": "CollapsibleEffectView",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QDomElement"
+                        },
+                        {
+                            "type": "QDomElement"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 157,
+                    "name": "parameterChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 158,
+                    "name": "syncEffectsPos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        },
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effectNeedsMonitorScene",
+                            "type": "MonitorSceneType"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 159,
+                    "name": "effectStateChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "effect",
+                            "type": "std::shared_ptr<EffectItemModel>"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 160,
+                    "name": "deleteEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "destRow",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effect",
+                            "type": "std::shared_ptr<EffectItemModel>"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 161,
+                    "name": "moveEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 162,
+                    "name": "checkMonitorPosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 163,
+                    "name": "seekTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QMap<QString,QString>&"
+                        },
+                        {
+                            "type": "QMap<QString,QString>&"
+                        },
+                        {
+                            "type": "QMap<QString,QString>&"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 165,
+                    "name": "startFilterJob",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 167,
+                    "name": "resetEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "effectModel",
+                            "type": "std::shared_ptr<EffectItemModel>"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 169,
+                    "name": "createGroup",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "CollapsibleEffectView*"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 170,
+                    "name": "unGroup",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 171,
+                    "name": "createRegion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QDomDocument"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 172,
+                    "name": "deleteGroup",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "GraphicsRectItem"
+                        },
+                        {
+                            "type": "ItemInfo"
+                        },
+                        {
+                            "type": "QDomElement"
+                        },
+                        {
+                            "name": "keyframes",
+                            "type": "QMap<QString,QString>"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 173,
+                    "name": "importClipKeyframes",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "GraphicsRectItem"
+                        },
+                        {
+                            "type": "ItemInfo"
+                        },
+                        {
+                            "type": "QDomElement"
+                        }
+                    ],
+                    "index": 14,
+                    "isCloned": true,
+                    "lineNumber": 173,
+                    "name": "importClipKeyframes",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "model",
+                            "type": "std::shared_ptr<EffectItemModel>"
+                        },
+                        {
+                            "name": "height",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 174,
+                    "name": "switchHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "row",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 175,
+                    "name": "activateEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "ObjectId"
+                        },
+                        {
+                            "name": "inOut",
+                            "type": "std::pair<int,int>"
+                        },
+                        {
+                            "name": "checked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 176,
+                    "name": "showEffectZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 18,
+                    "lineNumber": 178,
+                    "name": "effectNamesUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "collapse",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 180,
+                    "name": "collapseAllEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 181,
+                    "name": "refresh",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 85,
+                    "name": "slotSyncEffectsPos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "disable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 22,
+                    "lineNumber": 87,
+                    "name": "slotDisable",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "checked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 23,
+                    "lineNumber": 89,
+                    "name": "switchInOut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 24,
+                    "lineNumber": 90,
+                    "name": "slotResetEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "active",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 25,
+                    "lineNumber": 91,
+                    "name": "slotActivateEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "active",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 26,
+                    "lineNumber": 92,
+                    "name": "slotSetTargetEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 27,
+                    "lineNumber": 93,
+                    "name": "updateHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "block",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 28,
+                    "lineNumber": 95,
+                    "name": "blockWheelEvent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "row",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 29,
+                    "lineNumber": 97,
+                    "name": "switchCollapsed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "description",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 30,
+                    "lineNumber": 99,
+                    "name": "slotSaveEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 31,
+                    "isCloned": true,
+                    "lineNumber": 99,
+                    "name": "slotSaveEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 32,
+                    "isCloned": true,
+                    "lineNumber": 99,
+                    "name": "slotSaveEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 33,
+                    "lineNumber": 101,
+                    "name": "updateGroupedInstances",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 34,
+                    "lineNumber": 104,
+                    "name": "enableView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 35,
+                    "lineNumber": 105,
+                    "name": "enableHideKeyframes",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "expand",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 36,
+                    "lineNumber": 106,
+                    "name": "slotSwitch",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 37,
+                    "lineNumber": 107,
+                    "name": "slotDeleteEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 38,
+                    "lineNumber": 108,
+                    "name": "slotEffectUp",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 39,
+                    "lineNumber": 109,
+                    "name": "slotEffectDown",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 40,
+                    "lineNumber": 110,
+                    "name": "slotCreateGroup",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 41,
+                    "lineNumber": 111,
+                    "name": "slotCreateRegion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 42,
+                    "lineNumber": 112,
+                    "name": "slotUnGroup",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "QDomElement"
+                        },
+                        {
+                            "type": "QDomElement"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 43,
+                    "lineNumber": 114,
+                    "name": "slotUpdateRegionEffectParams",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 44,
+                    "lineNumber": 115,
+                    "name": "updateEffectZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "hide",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 45,
+                    "lineNumber": 116,
+                    "name": "slotHideKeyframes",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 46,
+                    "lineNumber": 117,
+                    "name": "enableAndExpand",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractCollapsibleWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "collapsibleeffectview.hpp",
+    "outputRevision": 69
+}

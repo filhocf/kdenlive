@@ -1,0 +1,336 @@
+{
+    "classes": [
+        {
+            "className": "ProjectItemModel",
+            "lineNumber": 43,
+            "object": true,
+            "qualifiedClassName": "ProjectItemModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 344,
+                    "name": "refreshAudioThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 345,
+                    "name": "refreshClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "MessageType"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 346,
+                    "name": "emitMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 347,
+                    "name": "refreshPanel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "long"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 348,
+                    "name": "requestAudioThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 350,
+                    "name": "markersNeedUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "dropFromSameSource",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 351,
+                    "name": "itemDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QList<QUrl>"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 352,
+                    "name": "urlsDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 353,
+                    "name": "effectDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 354,
+                    "name": "addTag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 355,
+                    "name": "addClipCut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 356,
+                    "name": "resetPlayOrLoopZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "controlUuid",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "clipName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 357,
+                    "name": "clipRenamed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 359,
+                    "name": "projectClipsModified",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "std::shared_ptr<AbstractProjectItem>"
+                        },
+                        {
+                            "name": "roles",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 300,
+                    "name": "onItemUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "role",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 301,
+                    "name": "onItemUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "PlaylistState::ClipState"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 303,
+                    "name": "setDragType",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "clipData",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 307,
+                    "name": "loadSubClips",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "dataMap",
+                            "type": "sequenceMap"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 308,
+                    "name": "loadSubSequences",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 309,
+                    "name": "requestBinClipDeletionById",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 313,
+                    "name": "slotUpdateInvalidCount",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractTreeModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "projectitemmodel.h",
+    "outputRevision": 69
+}

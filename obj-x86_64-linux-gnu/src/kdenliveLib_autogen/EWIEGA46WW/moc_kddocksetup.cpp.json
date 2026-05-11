@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "CustomWidgetFactory",
+            "lineNumber": 22,
+            "object": true,
+            "qualifiedClassName": "CustomWidgetFactory",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KDDockWidgets::QtWidgets::ViewFactory"
+                }
+            ]
+        }
+    ],
+    "inputFile": "kddocksetup.h",
+    "outputRevision": 69
+}

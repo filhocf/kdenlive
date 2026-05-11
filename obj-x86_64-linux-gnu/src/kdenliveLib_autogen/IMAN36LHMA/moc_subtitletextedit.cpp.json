@@ -1,0 +1,54 @@
+{
+    "classes": [
+        {
+            "className": "ASSTagHighlighter",
+            "lineNumber": 12,
+            "object": true,
+            "qualifiedClassName": "ASSTagHighlighter",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSyntaxHighlighter"
+                }
+            ]
+        },
+        {
+            "className": "SubtitleTextEdit",
+            "lineNumber": 31,
+            "object": true,
+            "qualifiedClassName": "SubtitleTextEdit",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 54,
+                    "name": "triggerUpdate",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "completion",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 44,
+                    "name": "insertCompletion",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KTextEdit"
+                }
+            ]
+        }
+    ],
+    "inputFile": "subtitletextedit.h",
+    "outputRevision": 69
+}

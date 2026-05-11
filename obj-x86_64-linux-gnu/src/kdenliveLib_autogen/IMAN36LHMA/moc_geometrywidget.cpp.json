@@ -1,0 +1,233 @@
+{
+    "classes": [
+        {
+            "className": "GeometryWidget",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "GeometryWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "val",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 98,
+                    "name": "valueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "r",
+                            "type": "QRect"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 99,
+                    "name": "updateMonitorGeometry",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "r",
+                            "type": "QRectF"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 67,
+                    "name": "slotUpdateGeometryRect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "std::pair<int,int>"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 68,
+                    "name": "slotSetRange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "rotation",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 69,
+                    "name": "slotUpdateRotation",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 72,
+                    "name": "slotAdjustRectKeyframeValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "isCloned": true,
+                    "lineNumber": 72,
+                    "name": "slotAdjustRectKeyframeValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 73,
+                    "name": "slotAdjustRectXKeyframeValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 74,
+                    "name": "slotAdjustRectYKeyframeValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "lineNumber": 75,
+                    "name": "slotAdjustToSource",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "lineNumber": 76,
+                    "name": "slotAdjustToFrameSize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 77,
+                    "name": "slotFitToWidth",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 12,
+                    "lineNumber": 78,
+                    "name": "slotFitToHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 79,
+                    "name": "slotResize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 14,
+                    "lineNumber": 81,
+                    "name": "slotMoveLeft",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 15,
+                    "lineNumber": 83,
+                    "name": "slotCenterH",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 85,
+                    "name": "slotMoveRight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 17,
+                    "lineNumber": 87,
+                    "name": "slotMoveTop",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "lineNumber": 89,
+                    "name": "slotCenterV",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 91,
+                    "name": "slotMoveBottom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 93,
+                    "name": "slotLockRatio",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 21,
+                    "lineNumber": 94,
+                    "name": "slotAdjustRectHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 22,
+                    "lineNumber": 95,
+                    "name": "slotAdjustRectWidth",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "geometrywidget.h",
+    "outputRevision": 69
+}

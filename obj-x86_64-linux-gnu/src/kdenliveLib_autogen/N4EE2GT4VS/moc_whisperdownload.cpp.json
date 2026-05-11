@@ -1,0 +1,130 @@
+{
+    "classes": [
+        {
+            "className": "WhisperDownload",
+            "lineNumber": 23,
+            "object": true,
+            "qualifiedClassName": "WhisperDownload",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "hash",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "match",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 59,
+                    "name": "itemMatch",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "scriptName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "args",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "jobData",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 50,
+                    "name": "parseScriptFeedback",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "scriptName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "args",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 51,
+                    "name": "scriptFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 52,
+                    "name": "downloadModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "feedback",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 53,
+                    "name": "installFeedback",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "hashesToCheck",
+                            "type": "QMap<QString,QString>"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 54,
+                    "name": "processHashCheck",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 55,
+                    "name": "updateDownloadButton",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 56,
+                    "name": "queryClose",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "whisperdownload.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,54 @@
+{
+    "classes": [
+        {
+            "className": "EffectBasket",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "EffectBasket",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QVariantMap"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 34,
+                    "name": "activateAsset",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 28,
+                    "name": "slotReloadBasket",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "QListWidgetItem*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 31,
+                    "name": "slotAddEffect",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QListWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "effectbasket.h",
+    "outputRevision": 69
+}

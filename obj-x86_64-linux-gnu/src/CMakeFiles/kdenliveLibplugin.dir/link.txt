@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../bin/org/kde/kdenlive/libkdenliveLibplugin.a CMakeFiles/kdenliveLibplugin.dir/kdenliveLibplugin_autogen/mocs_compilation.cpp.o CMakeFiles/kdenliveLibplugin.dir/kdenliveLibplugin_org_kde_kdenlivePlugin.cpp.o
+/usr/bin/ranlib ../bin/org/kde/kdenlive/libkdenliveLibplugin.a

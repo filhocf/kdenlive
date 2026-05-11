@@ -1,0 +1,348 @@
+{
+    "classes": [
+        {
+            "className": "GuideFilterEventEater",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "GuideFilterEventEater",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 36,
+                    "name": "clearSearchLine",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "GuidesProxyModel",
+            "lineNumber": 39,
+            "object": true,
+            "qualifiedClassName": "GuidesProxyModel",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 56,
+                    "name": "refreshDar",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QIdentityProxyModel"
+                }
+            ]
+        },
+        {
+            "className": "GuidesList",
+            "lineNumber": 69,
+            "object": true,
+            "qualifiedClassName": "GuidesList",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 84,
+                    "name": "removeGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 85,
+                    "name": "selectAll",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 86,
+                    "name": "updateJobProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 88,
+                    "name": "markerActivated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 91,
+                    "name": "saveGuides",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 92,
+                    "name": "editGuides",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 93,
+                    "name": "importGuides",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 94,
+                    "name": "editGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "selected",
+                            "type": "QItemSelection"
+                        },
+                        {
+                            "type": "QItemSelection"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 95,
+                    "name": "selectionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "lineNumber": 96,
+                    "name": "addGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "lineNumber": 97,
+                    "name": "configureGuides",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 98,
+                    "name": "rebuildCategories",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "categories",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 99,
+                    "name": "updateFilter",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 100,
+                    "name": "filterView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ac",
+                            "type": "QAction*"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 101,
+                    "name": "sortView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "descending",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 102,
+                    "name": "changeSortOrder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 103,
+                    "name": "refreshDefaultCategory",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 104,
+                    "name": "switchFilter",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 106,
+                    "name": "showAllMarkers",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 108,
+                    "name": "rebuildAllMarkers",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "uuid",
+                            "type": "QUuid"
+                        },
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 20,
+                    "lineNumber": 110,
+                    "name": "renameTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 112,
+                    "name": "slotShowThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 22,
+                    "lineNumber": 114,
+                    "name": "buildMissingThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "start",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "end",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "roles",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 23,
+                    "lineNumber": 116,
+                    "name": "checkGuideChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 24,
+                    "lineNumber": 117,
+                    "name": "fetchMovedThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 25,
+                    "lineNumber": 118,
+                    "name": "rebuildThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 26,
+                    "lineNumber": 120,
+                    "name": "activateMarker",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::GuidesList_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "guideslist.h",
+    "outputRevision": 69
+}

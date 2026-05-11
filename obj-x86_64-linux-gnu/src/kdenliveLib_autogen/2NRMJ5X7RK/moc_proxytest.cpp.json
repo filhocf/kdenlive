@@ -1,0 +1,66 @@
+{
+    "classes": [
+        {
+            "className": "ProxyTest",
+            "lineNumber": 38,
+            "object": true,
+            "qualifiedClassName": "ProxyTest",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 58,
+                    "name": "jobCanceled",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 47,
+                    "name": "startTest",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "data",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 48,
+                    "name": "addAnalysis",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 49,
+                    "name": "showMessage",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::TestProxy_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "proxytest.h",
+    "outputRevision": 69
+}

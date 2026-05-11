@@ -1,0 +1,242 @@
+{
+    "classes": [
+        {
+            "className": "SubtitleModel",
+            "lineNumber": 31,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newText",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldText",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 190,
+                    "name": "editSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "startFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "oldEndFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "refreshModel",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 192,
+                    "name": "resizeSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startframe",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 194,
+                    "name": "addSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startframe",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "isCloned": true,
+                    "lineNumber": 194,
+                    "name": "addSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startframe",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 11,
+                    "isCloned": true,
+                    "lineNumber": 194,
+                    "name": "addSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "isCloned": true,
+                    "lineNumber": 194,
+                    "name": "addSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameframe",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endframe",
+                            "type": "int"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 196,
+                    "name": "deleteSubtitle",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "SubtitleModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 333,
+                    "name": "modelChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 334,
+                    "name": "updateSubtitleStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 335,
+                    "name": "activeSubLayerChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "page",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 336,
+                    "name": "showSubtitleManager",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "workPath",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 289,
+                    "name": "parseSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "data",
+                            "type": "QJsonArray"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 292,
+                    "name": "jsontoSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 294,
+                    "name": "setText",
+                    "returnType": "bool"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractListModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "subtitlemodel.hpp",
+    "outputRevision": 69
+}

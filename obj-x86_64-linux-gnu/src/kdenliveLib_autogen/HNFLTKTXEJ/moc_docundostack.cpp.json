@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "DocUndoStack",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "DocUndoStack",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 20,
+                    "name": "invalidate",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QUndoStack"
+                }
+            ]
+        }
+    ],
+    "inputFile": "docundostack.hpp",
+    "outputRevision": 69
+}

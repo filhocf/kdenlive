@@ -1,0 +1,48 @@
+{
+    "classes": [
+        {
+            "className": "MonitorAudioLevel",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "MonitorAudioLevel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "levels",
+                            "type": "QList<double>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 35,
+                    "name": "audioLevelsAvailable",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "values",
+                            "type": "QList<double>"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 32,
+                    "name": "setAudioValues",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "ScopeWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "monitoraudiolevel.h",
+    "outputRevision": 69
+}

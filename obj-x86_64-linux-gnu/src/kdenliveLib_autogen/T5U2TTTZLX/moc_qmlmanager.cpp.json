@@ -1,0 +1,81 @@
+{
+    "classes": [
+        {
+            "className": "QmlManager",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "QmlManager",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QVariantList"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 49,
+                    "name": "effectPointsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 50,
+                    "name": "activateTrack",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "block",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 42,
+                    "name": "blockSceneChange",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 45,
+                    "name": "effectPolygonChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "QVariant"
+                        },
+                        {
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 46,
+                    "name": "effectRotoChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "qmlmanager.h",
+    "outputRevision": 69
+}

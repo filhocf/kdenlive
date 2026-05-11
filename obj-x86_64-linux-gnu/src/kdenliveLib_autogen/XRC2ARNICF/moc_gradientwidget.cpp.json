@@ -1,0 +1,66 @@
+{
+    "classes": [
+        {
+            "className": "GradientWidget",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "GradientWidget",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 44,
+                    "name": "updatePreview",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 45,
+                    "name": "saveGradient",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 45,
+                    "name": "saveGradient",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 46,
+                    "name": "loadGradient",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 47,
+                    "name": "deleteGradient",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::GradientEdit_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "gradientwidget.h",
+    "outputRevision": 69
+}

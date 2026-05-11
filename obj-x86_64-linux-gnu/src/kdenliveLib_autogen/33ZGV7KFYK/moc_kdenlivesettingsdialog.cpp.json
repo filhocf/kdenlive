@@ -1,0 +1,367 @@
+{
+    "classes": [
+        {
+            "className": "KdenliveSettingsDialog",
+            "lineNumber": 33,
+            "object": true,
+            "qualifiedClassName": "KdenliveSettingsDialog",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 156,
+                    "name": "customChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "fullReset",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 157,
+                    "name": "doResetConsumer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 158,
+                    "name": "updateCaptureFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 159,
+                    "name": "updateLibraryFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "resetConfig",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 161,
+                    "name": "restartKdenlive",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "isCloned": true,
+                    "lineNumber": 161,
+                    "name": "restartKdenlive",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 162,
+                    "name": "checkTabPosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 164,
+                    "name": "resetView",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "protected",
+                    "index": 8,
+                    "lineNumber": 49,
+                    "name": "updateSettings",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "index": 9,
+                    "lineNumber": 50,
+                    "name": "updateWidgets",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "index": 10,
+                    "lineNumber": 51,
+                    "name": "hasChanged",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "protected",
+                    "index": 11,
+                    "lineNumber": 52,
+                    "name": "accept",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 55,
+                    "name": "slotCheckShuttle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 13,
+                    "isCloned": true,
+                    "lineNumber": 55,
+                    "name": "slotCheckShuttle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 56,
+                    "name": "slotUpdateShuttleDevice",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 15,
+                    "isCloned": true,
+                    "lineNumber": 56,
+                    "name": "slotUpdateShuttleDevice",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 57,
+                    "name": "slotEditImageApplication",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 17,
+                    "lineNumber": 58,
+                    "name": "slotEditAudioApplication",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "lineNumber": 59,
+                    "name": "slotEditVideoApplication",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 60,
+                    "name": "slotEditGlaxnimateApplication",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 61,
+                    "name": "slotReadAudioDevices",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 21,
+                    "lineNumber": 62,
+                    "name": "slotUpdateGrabRegionStatus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 22,
+                    "lineNumber": 63,
+                    "name": "slotCheckAlsaDriver",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 23,
+                    "lineNumber": 64,
+                    "name": "slotCheckAudioBackend",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 24,
+                    "lineNumber": 65,
+                    "name": "slotAddTranscode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 25,
+                    "lineNumber": 66,
+                    "name": "slotDeleteTranscode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 26,
+                    "lineNumber": 68,
+                    "name": "slotUpdateTranscodingProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 27,
+                    "lineNumber": 70,
+                    "name": "slotEnableTranscodeUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 28,
+                    "lineNumber": 72,
+                    "name": "slotSetTranscodeProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 29,
+                    "lineNumber": 73,
+                    "name": "slotShuttleModified",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 30,
+                    "lineNumber": 74,
+                    "name": "slotDialogModified",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 31,
+                    "lineNumber": 75,
+                    "name": "slotRevealCaptureFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 32,
+                    "lineNumber": 76,
+                    "name": "slotEnableLibraryFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 33,
+                    "lineNumber": 77,
+                    "name": "slotEnableVideoFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 34,
+                    "lineNumber": 78,
+                    "name": "slotReloadBlackMagic",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 35,
+                    "lineNumber": 79,
+                    "name": "slotReloadShuttleDevices",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 36,
+                    "lineNumber": 81,
+                    "name": "fillMonitorData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 37,
+                    "lineNumber": 83,
+                    "name": "configureExternalProxies",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 38,
+                    "lineNumber": 85,
+                    "name": "openBrowserUrl",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 39,
+                    "lineNumber": 86,
+                    "name": "loadExternalProxyProfiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "dragOnTitleBar",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 40,
+                    "lineNumber": 88,
+                    "name": "slotUpdateBreezeDrag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 41,
+                    "lineNumber": 90,
+                    "name": "useRecordDefault",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KConfigDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "kdenlivesettingsdialog.h",
+    "outputRevision": 69
+}

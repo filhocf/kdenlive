@@ -1,0 +1,232 @@
+{
+    "classes": [
+        {
+            "className": "SimpleEditorEventFilter",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "SimpleEditorEventFilter",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "event",
+                            "type": "QKeyEvent*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 22,
+                    "name": "singleKeyPress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "event",
+                            "type": "QInputMethodEvent*"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 23,
+                    "name": "inputMethod",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "event",
+                            "type": "QKeyEvent*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 24,
+                    "name": "shortCut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 25,
+                    "name": "triggerUpdate",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "SubtitleEdit",
+            "lineNumber": 33,
+            "object": true,
+            "qualifiedClassName": "SubtitleEdit",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 78,
+                    "name": "addSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 79,
+                    "name": "cutSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "page",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 80,
+                    "name": "showSubtitleManager",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 42,
+                    "name": "setActiveSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 45,
+                    "name": "updateSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 46,
+                    "name": "goToPrevious",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 47,
+                    "name": "goToNext",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 48,
+                    "name": "slotZoomIn",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 49,
+                    "name": "slotZoomOut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "lineNumber": 51,
+                    "name": "syncSimpleText",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "lineNumber": 52,
+                    "name": "slotToggleBold",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 53,
+                    "name": "slotToggleItalic",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 12,
+                    "lineNumber": 54,
+                    "name": "slotToggleUnderline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 13,
+                    "lineNumber": 55,
+                    "name": "slotToggleStrikeOut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 14,
+                    "lineNumber": 56,
+                    "name": "slotSelectFont",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 15,
+                    "lineNumber": 57,
+                    "name": "slotResetStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 58,
+                    "name": "slotSetPosition",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::SubEdit_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "subtitleedit.h",
+    "outputRevision": 69
+}

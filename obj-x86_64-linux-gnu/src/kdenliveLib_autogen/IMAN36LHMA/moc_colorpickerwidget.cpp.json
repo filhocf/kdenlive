@@ -1,0 +1,105 @@
+{
+    "classes": [
+        {
+            "className": "MyFrame",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "MyFrame",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "getColor",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QFrame"
+                }
+            ]
+        },
+        {
+            "className": "ColorPickerWidget",
+            "lineNumber": 36,
+            "object": true,
+            "qualifiedClassName": "ColorPickerWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QColor"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 91,
+                    "name": "colorPicked",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 93,
+                    "name": "disableCurrentFilter",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 77,
+                    "name": "slotSetupEventFilter",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 80,
+                    "name": "slotGetAverageColor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 84,
+                    "name": "grabColorDBus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "response",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "results",
+                            "type": "QVariantMap"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 86,
+                    "name": "gotColorResponse",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "colorpickerwidget.h",
+    "outputRevision": 69
+}

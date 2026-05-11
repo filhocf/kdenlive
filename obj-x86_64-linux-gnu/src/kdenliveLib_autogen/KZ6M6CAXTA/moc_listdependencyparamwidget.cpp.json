@@ -1,0 +1,44 @@
+{
+    "classes": [
+        {
+            "className": "ListDependencyParamWidget",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "ListDependencyParamWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 63,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 67,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ListDependencyParamWidget_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "listdependencyparamwidget.h",
+    "outputRevision": 69
+}

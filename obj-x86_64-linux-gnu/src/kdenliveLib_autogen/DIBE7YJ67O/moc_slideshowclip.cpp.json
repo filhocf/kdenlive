@@ -1,0 +1,116 @@
+{
+    "classes": [
+        {
+            "className": "SlideshowClip",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "SlideshowClip",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 49,
+                    "name": "parseFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 50,
+                    "name": "slotEnableLuma",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 51,
+                    "name": "slotEnableThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 52,
+                    "name": "slotEnableLumaFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 53,
+                    "name": "slotUpdateDurationFormat",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 54,
+                    "name": "slotGenerateThumbs",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "fileItem",
+                            "type": "KFileItem"
+                        },
+                        {
+                            "name": "pix",
+                            "type": "QPixmap"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 55,
+                    "name": "slotSetPixmap",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "active",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 57,
+                    "name": "slotMethodChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "slideshowclip.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "ConnectionHandler",
+            "lineNumber": 25,
+            "object": true,
+            "qualifiedClassName": "ConnectionHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "connectionhandler.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,206 @@
+{
+    "classes": [
+        {
+            "className": "AbstractScopeWidget",
+            "lineNumber": 55,
+            "object": true,
+            "qualifiedClassName": "AbstractScopeWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 213,
+                    "name": "signalHUDRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 214,
+                    "name": "signalScopeRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 215,
+                    "name": "signalBackgroundRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 220,
+                    "name": "signalMousePositionChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "doUpdate",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 201,
+                    "name": "forceUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "isCloned": true,
+                    "lineNumber": 201,
+                    "name": "forceUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 202,
+                    "name": "forceUpdateHUD",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 203,
+                    "name": "forceUpdateScope",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 204,
+                    "name": "forceUpdateBackground",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 273,
+                    "name": "slotContextMenuRequested",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "index": 10,
+                    "lineNumber": 277,
+                    "name": "slotRenderZoneUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 280,
+                    "name": "slotHUDRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 281,
+                    "name": "slotScopeRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "mseconds",
+                            "type": "uint"
+                        },
+                        {
+                            "name": "accelerationFactor",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 282,
+                    "name": "slotBackgroundRenderingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "realtimeChecked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 285,
+                    "name": "slotResetRealtimeFactor",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "abstractscopewidget.h",
+    "outputRevision": 69
+}

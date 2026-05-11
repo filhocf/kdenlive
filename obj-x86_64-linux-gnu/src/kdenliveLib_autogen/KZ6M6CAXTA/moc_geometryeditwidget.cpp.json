@@ -1,0 +1,70 @@
+{
+    "classes": [
+        {
+            "className": "GeometryEditWidget",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "GeometryEditWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 32,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "active",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "outside",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 36,
+                    "name": "slotInitMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 40,
+                    "name": "monitorSeek",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "geometryeditwidget.hpp",
+    "outputRevision": 69
+}

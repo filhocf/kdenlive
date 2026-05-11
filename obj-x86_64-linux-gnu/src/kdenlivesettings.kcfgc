@@ -1,0 +1,7 @@
+Mutators=true
+Singleton=true
+DefaultValueGetters=true
+GenerateProperties=true
+QmlRegistration=true
+File=kdenlivesettings.kcfg
+ClassName=KdenliveSettings

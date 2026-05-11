@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "TimelineHandler",
+            "lineNumber": 36,
+            "object": true,
+            "qualifiedClassName": "TimelineHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "timelinehandler.h",
+    "outputRevision": 69
+}

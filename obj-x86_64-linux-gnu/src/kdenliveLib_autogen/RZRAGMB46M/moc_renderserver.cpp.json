@@ -1,0 +1,115 @@
+{
+    "classes": [
+        {
+            "className": "RenderServer",
+            "lineNumber": 14,
+            "object": true,
+            "qualifiedClassName": "RenderServer",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "progress",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 22,
+                    "name": "setRenderingProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "status",
+                            "type": "int"
+                        },
+                        {
+                            "name": "error",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 23,
+                    "name": "setRenderingFinished",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 26,
+                    "name": "abortJob",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 29,
+                    "name": "jobConnected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "json",
+                            "type": "QJsonObject"
+                        },
+                        {
+                            "name": "socket",
+                            "type": "QLocalSocket*"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 30,
+                    "name": "handleJson",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 31,
+                    "name": "jobSent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 32,
+                    "name": "abortAllJobs",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "renderserver.h",
+    "outputRevision": 69
+}

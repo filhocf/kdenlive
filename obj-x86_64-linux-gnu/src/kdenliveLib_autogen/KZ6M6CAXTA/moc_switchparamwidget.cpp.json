@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "SwitchParamWidget",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "SwitchParamWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 31,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "switchparamwidget.hpp",
+    "outputRevision": 69
+}

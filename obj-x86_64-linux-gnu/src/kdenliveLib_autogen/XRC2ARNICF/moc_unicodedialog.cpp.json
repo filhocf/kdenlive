@@ -1,0 +1,107 @@
+{
+    "classes": [
+        {
+            "className": "UnicodeDialog",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "UnicodeDialog",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 27,
+                    "name": "charSelected",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 23,
+                    "name": "slotAccept",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        },
+        {
+            "className": "UnicodeWidget",
+            "lineNumber": 33,
+            "object": true,
+            "qualifiedClassName": "UnicodeWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 77,
+                    "name": "charSelected",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 80,
+                    "name": "slotReturnPressed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 83,
+                    "name": "slotTextChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 84,
+                    "name": "slotNextUnicode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 85,
+                    "name": "slotPrevUnicode",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::UnicodeWidget_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "unicodedialog.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "MixerSeparator",
+            "lineNumber": 10,
+            "object": true,
+            "qualifiedClassName": "MixerSeparator",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "mixerseparator.h",
+    "outputRevision": 69
+}

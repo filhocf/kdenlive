@@ -14,6 +14,8 @@ set (RELEASE_SERVICE_VERSION_MICRO "0")
 set(KDENLIVE_VERSION "${RELEASE_SERVICE_VERSION_MAJOR}.${RELEASE_SERVICE_VERSION_MINOR}.${RELEASE_SERVICE_VERSION_MICRO}")
 
 project(Kdenlive VERSION ${KDENLIVE_VERSION})
+find_package(Qt6 REQUIRED COMPONENTS WebSockets)
+include_directories(${Qt6WebSockets_INCLUDE_DIRS})
 
 include(FeatureSummary)
 include(GenerateExportHeader)

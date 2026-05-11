@@ -1,0 +1,46 @@
+{
+    "classes": [
+        {
+            "className": "EffectListWidget",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "EffectListWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 41,
+                    "name": "reloadCustomEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 42,
+                    "name": "switchSplitter",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AssetListWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "effectlistwidget.hpp",
+    "outputRevision": 69
+}

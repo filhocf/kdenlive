@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "ProjectFolder",
+            "lineNumber": 20,
+            "object": true,
+            "qualifiedClassName": "ProjectFolder",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractProjectItem"
+                }
+            ]
+        }
+    ],
+    "inputFile": "projectfolder.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,130 @@
+{
+    "classes": [
+        {
+            "className": "EncodingProfilesDialog",
+            "lineNumber": 25,
+            "object": true,
+            "qualifiedClassName": "EncodingProfilesDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 34,
+                    "name": "slotLoadProfiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 35,
+                    "name": "slotShowParams",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 36,
+                    "name": "slotDeleteProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 37,
+                    "name": "slotAddProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 38,
+                    "name": "slotEditProfile",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ManageEncodingProfile_UI"
+                }
+            ]
+        },
+        {
+            "className": "EncodingProfilesChooser",
+            "lineNumber": 45,
+            "object": true,
+            "qualifiedClassName": "EncodingProfilesChooser",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 59,
+                    "name": "slotUpdateProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 71,
+                    "name": "slotManageEncodingProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 72,
+                    "name": "loadEncodingProfiles",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        },
+        {
+            "className": "EncodingTimelinePreviewProfilesChooser",
+            "lineNumber": 75,
+            "object": true,
+            "qualifiedClassName": "EncodingTimelinePreviewProfilesChooser",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 88,
+                    "name": "currentIndexChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 85,
+                    "name": "loadEncodingProfiles",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "EncodingProfilesChooser"
+                }
+            ]
+        }
+    ],
+    "inputFile": "encodingprofilesdialog.h",
+    "outputRevision": 69
+}

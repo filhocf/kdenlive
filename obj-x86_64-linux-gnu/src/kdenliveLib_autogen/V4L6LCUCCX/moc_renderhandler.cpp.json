@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "RenderHandler",
+            "lineNumber": 29,
+            "object": true,
+            "qualifiedClassName": "RenderHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "renderhandler.h",
+    "outputRevision": 69
+}

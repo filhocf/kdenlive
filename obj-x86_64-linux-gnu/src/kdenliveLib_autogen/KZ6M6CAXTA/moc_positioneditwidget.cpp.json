@@ -1,0 +1,56 @@
+{
+    "classes": [
+        {
+            "className": "PositionEditWidget",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "PositionEditWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 53,
+                    "name": "valueChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 37,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 41,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 50,
+                    "name": "slotUpdatePosition",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "positioneditwidget.hpp",
+    "outputRevision": 69
+}

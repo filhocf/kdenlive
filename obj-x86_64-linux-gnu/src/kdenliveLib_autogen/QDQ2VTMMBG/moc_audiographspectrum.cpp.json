@@ -1,0 +1,67 @@
+{
+    "classes": [
+        {
+            "className": "AudioGraphWidget",
+            "lineNumber": 35,
+            "object": true,
+            "qualifiedClassName": "AudioGraphWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "bands",
+                            "type": "QList<float>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 43,
+                    "name": "showAudio",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        },
+        {
+            "className": "AudioGraphSpectrum",
+            "lineNumber": 67,
+            "object": true,
+            "qualifiedClassName": "AudioGraphSpectrum",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 84,
+                    "name": "refreshPixmap",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 87,
+                    "name": "activate",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "ScopeWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "audiographspectrum.h",
+    "outputRevision": 69
+}

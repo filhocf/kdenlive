@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "OtioImport",
+            "lineNumber": 62,
+            "object": true,
+            "qualifiedClassName": "OtioImport",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 74,
+                    "name": "slotImport",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "otioimport.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "BezierSplineEditor",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "BezierSplineEditor",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractCurveWidget<CubicBezierSpline>"
+                }
+            ]
+        }
+    ],
+    "inputFile": "beziersplineeditor.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,86 @@
+{
+    "classes": [
+        {
+            "className": "SpeechDialog",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "SpeechDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 51,
+                    "name": "slotProcessSpeech",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "exitCode",
+                            "type": "int"
+                        },
+                        {
+                            "name": "status",
+                            "type": "QProcess::ExitStatus"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 52,
+                    "name": "slotProcessSpeechStatus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 53,
+                    "name": "slotProcessProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 54,
+                    "name": "slotProcessWhisperProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "engine",
+                            "type": "SpeechToTextEngine::EngineType"
+                        },
+                        {
+                            "name": "models",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 55,
+                    "name": "buildSpeechModelsList",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 56,
+                    "name": "checkDeps",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::SpeechDialog_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "speechdialog.h",
+    "outputRevision": 69
+}

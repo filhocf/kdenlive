@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "BinHandler",
+            "lineNumber": 33,
+            "object": true,
+            "qualifiedClassName": "BinHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "binhandler.h",
+    "outputRevision": 69
+}

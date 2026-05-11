@@ -1,0 +1,1401 @@
+{
+    "classes": [
+        {
+            "className": "MonitorProxy",
+            "lineNumber": 22,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 54,
+                    "lineNumber": 93,
+                    "name": "setPosition",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "delta",
+                            "type": "int"
+                        },
+                        {
+                            "name": "modifiers",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 55,
+                    "lineNumber": 95,
+                    "name": "seek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 56,
+                    "isConst": true,
+                    "lineNumber": 96,
+                    "name": "getUuid",
+                    "returnType": "QByteArray"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 57,
+                    "lineNumber": 97,
+                    "name": "selectClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 58,
+                    "lineNumber": 98,
+                    "name": "clipBoundary",
+                    "returnType": "QPoint"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "sendUpdate",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 59,
+                    "lineNumber": 105,
+                    "name": "setZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 60,
+                    "isCloned": true,
+                    "lineNumber": 105,
+                    "name": "setZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "isClipMonitor",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 61,
+                    "lineNumber": 108,
+                    "name": "activateClipMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frames",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 62,
+                    "isConst": true,
+                    "lineNumber": 112,
+                    "name": "toTimecode",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 63,
+                    "lineNumber": 113,
+                    "name": "startZoneMove",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 64,
+                    "lineNumber": 114,
+                    "name": "endZoneMove",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 65,
+                    "lineNumber": 115,
+                    "name": "switchGrid",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 66,
+                    "isConst": true,
+                    "lineNumber": 116,
+                    "name": "fps",
+                    "returnType": "double"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 67,
+                    "isConst": true,
+                    "lineNumber": 117,
+                    "name": "setWidgetKeyBinding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 68,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 117,
+                    "name": "setWidgetKeyBinding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "effectData",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "effectSource",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 69,
+                    "lineNumber": 118,
+                    "name": "addEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "uuid",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 70,
+                    "lineNumber": 119,
+                    "name": "terminateJob",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 71,
+                    "lineNumber": 120,
+                    "name": "refreshAudio",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "newPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 72,
+                    "lineNumber": 127,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 73,
+                    "isCloned": true,
+                    "lineNumber": 127,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 74,
+                    "isCloned": true,
+                    "lineNumber": 127,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "comment",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 75,
+                    "lineNumber": 133,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "comment",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 76,
+                    "isCloned": true,
+                    "lineNumber": 133,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 77,
+                    "isCloned": true,
+                    "lineNumber": 133,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 29,
+                    "member": "m_position",
+                    "name": "position",
+                    "notify": "positionChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setPosition"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 30,
+                    "name": "profile",
+                    "notify": "profileChanged",
+                    "read": "profile",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QPoint",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 31,
+                    "member": "m_seekFinished",
+                    "name": "seekFinished",
+                    "notify": "seekFinishedChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 32,
+                    "name": "zoneIn",
+                    "notify": "zoneChanged",
+                    "read": "zoneIn",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setZoneIn"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 33,
+                    "name": "zoneOut",
+                    "notify": "zoneChanged",
+                    "read": "zoneOut",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setZoneOut"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 34,
+                    "member": "m_audioSynced",
+                    "name": "audioSynced",
+                    "notify": "audioSyncedChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setAudioSynced"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 35,
+                    "name": "rulerHeight",
+                    "notify": "rulerHeightChanged",
+                    "read": "rulerHeight",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setRulerHeight"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 36,
+                    "member": "m_markerComment",
+                    "name": "markerComment",
+                    "notify": "markerChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 37,
+                    "member": "m_markerColor",
+                    "name": "markerColor",
+                    "notify": "markerChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 38,
+                    "name": "timecode",
+                    "notify": "timecodeChanged",
+                    "read": "timecode",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 39,
+                    "name": "trimmingTC1",
+                    "notify": "trimmingTC1Changed",
+                    "read": "trimmingTC1",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 40,
+                    "name": "trimmingTC2",
+                    "notify": "trimmingTC2Changed",
+                    "read": "trimmingTC2",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 41,
+                    "member": "m_audioStreams",
+                    "name": "audioStreams",
+                    "notify": "audioThumbChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QList<int>",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "lineNumber": 42,
+                    "member": "m_audioChannels",
+                    "name": "audioChannels",
+                    "notify": "audioThumbChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QList<int>",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 14,
+                    "lineNumber": 43,
+                    "member": "m_boundsCount",
+                    "name": "clipBounds",
+                    "notify": "clipBoundsChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 15,
+                    "lineNumber": 44,
+                    "name": "overlayType",
+                    "notify": "overlayTypeChanged",
+                    "read": "overlayType",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setOverlayType"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 16,
+                    "lineNumber": 45,
+                    "name": "showSafezone",
+                    "notify": "showSafezoneChanged",
+                    "read": "showSafezone",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setShowSafezone"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 17,
+                    "lineNumber": 46,
+                    "name": "maskOpacity",
+                    "notify": "maskOpacityChanged",
+                    "read": "maskOpacity",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setMaskOpacity"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 18,
+                    "lineNumber": 47,
+                    "name": "maskInverted",
+                    "read": "maskInverted",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setMaskInverted"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 19,
+                    "lineNumber": 48,
+                    "member": "m_maskMode",
+                    "name": "maskMode",
+                    "notify": "maskModeChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "MaskModeType::MaskCreationMode",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 20,
+                    "lineNumber": 49,
+                    "member": "m_speed",
+                    "name": "speed",
+                    "notify": "speedChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 21,
+                    "lineNumber": 50,
+                    "member": "m_lastClips",
+                    "name": "lastClips",
+                    "notify": "lastClipsChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 22,
+                    "lineNumber": 51,
+                    "member": "m_dragType",
+                    "name": "dragType",
+                    "notify": "dragTypeChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 23,
+                    "lineNumber": 54,
+                    "member": "m_hasAV",
+                    "name": "clipHasAV",
+                    "notify": "clipHasAVChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 24,
+                    "lineNumber": 57,
+                    "member": "m_clipName",
+                    "name": "clipName",
+                    "notify": "clipNameChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 25,
+                    "lineNumber": 58,
+                    "member": "m_previewOverlay",
+                    "name": "previewOverlay",
+                    "notify": "previewOverlayChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QUrl",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 26,
+                    "lineNumber": 59,
+                    "member": "m_clipStream",
+                    "name": "clipStream",
+                    "notify": "clipStreamChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 27,
+                    "lineNumber": 62,
+                    "member": "m_clipType",
+                    "name": "clipType",
+                    "notify": "clipTypeChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 28,
+                    "lineNumber": 63,
+                    "member": "m_clipId",
+                    "name": "clipId",
+                    "notify": "clipIdChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 29,
+                    "lineNumber": 64,
+                    "member": "m_runningJobs",
+                    "name": "runningJobs",
+                    "notify": "runningJobsChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 30,
+                    "lineNumber": 65,
+                    "member": "m_jobsProgress",
+                    "name": "jobsProgress",
+                    "notify": "jobsProgressChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QList<int>",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 31,
+                    "lineNumber": 66,
+                    "member": "m_jobsUuids",
+                    "name": "jobsUuids",
+                    "notify": "jobsProgressChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QStringList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 32,
+                    "lineNumber": 67,
+                    "name": "monitorIsActive",
+                    "notify": "activeMonitorChanged",
+                    "read": "monitorIsActive",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 33,
+                    "lineNumber": 68,
+                    "name": "isKeyframe",
+                    "notify": "isKeyframeChanged",
+                    "read": "isKeyframe",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setIsKeyframe"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 34,
+                    "lineNumber": 69,
+                    "name": "cursorOutsideEffect",
+                    "notify": "cursorOutsideEffectChanged",
+                    "read": "cursorOutsideEffect",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setCursorOutsideEffect"
+                }
+            ],
+            "qualifiedClassName": "MonitorProxy",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 169,
+                    "name": "positionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 170,
+                    "name": "seekFinishedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "noAudioScrub",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 171,
+                    "name": "requestSeek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 172,
+                    "name": "zoneChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 173,
+                    "name": "saveZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QPoint"
+                        },
+                        {
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 174,
+                    "name": "saveZoneWithUndo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 175,
+                    "name": "markerChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 176,
+                    "name": "audioSyncedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 177,
+                    "name": "rulerHeightChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 178,
+                    "name": "addSnap",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 179,
+                    "name": "removeSnap",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 180,
+                    "name": "triggerAction",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 181,
+                    "name": "overlayTypeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 182,
+                    "name": "showSafezoneChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "lineNumber": 183,
+                    "name": "maskOpacityChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "lineNumber": 184,
+                    "name": "maskModeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 16,
+                    "lineNumber": 185,
+                    "name": "builtinEffectsEnabledChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "addOnly",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 186,
+                    "name": "addRemoveKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 18,
+                    "isCloned": true,
+                    "lineNumber": 186,
+                    "name": "addRemoveKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 191,
+                    "name": "seekToKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 192,
+                    "name": "clipHasAVChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 21,
+                    "lineNumber": 193,
+                    "name": "clipNameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 22,
+                    "lineNumber": 194,
+                    "name": "clipStreamChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 23,
+                    "lineNumber": 195,
+                    "name": "clipTypeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 24,
+                    "lineNumber": 196,
+                    "name": "clipIdChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 25,
+                    "lineNumber": 197,
+                    "name": "audioThumbChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 26,
+                    "lineNumber": 198,
+                    "name": "audioThumbFormatChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 27,
+                    "lineNumber": 199,
+                    "name": "audioThumbNormalizeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 28,
+                    "lineNumber": 200,
+                    "name": "profileChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 29,
+                    "lineNumber": 201,
+                    "name": "timecodeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 30,
+                    "lineNumber": 202,
+                    "name": "trimmingTC1Changed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 31,
+                    "lineNumber": 203,
+                    "name": "trimmingTC2Changed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 32,
+                    "lineNumber": 204,
+                    "name": "speedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 33,
+                    "lineNumber": 205,
+                    "name": "clipBoundsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 34,
+                    "lineNumber": 206,
+                    "name": "runningJobsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 35,
+                    "lineNumber": 207,
+                    "name": "jobsProgressChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 36,
+                    "lineNumber": 208,
+                    "name": "addTimelineEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 37,
+                    "lineNumber": 209,
+                    "name": "lastClipsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 38,
+                    "lineNumber": 211,
+                    "name": "switchFocusClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 39,
+                    "lineNumber": 213,
+                    "name": "enableTransform",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 40,
+                    "lineNumber": 214,
+                    "name": "previewOverlayChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 41,
+                    "lineNumber": 215,
+                    "name": "refreshMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 42,
+                    "lineNumber": 216,
+                    "name": "activeMonitorChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 43,
+                    "lineNumber": 217,
+                    "name": "isKeyframeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 44,
+                    "lineNumber": 218,
+                    "name": "cursorOutsideEffectChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 45,
+                    "lineNumber": 219,
+                    "name": "dragTypeChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 46,
+                    "lineNumber": 221,
+                    "name": "rebuildAudio",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "bounds",
+                            "type": "QList<QPoint>"
+                        }
+                    ],
+                    "index": 47,
+                    "lineNumber": 262,
+                    "name": "updateClipBounds",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 48,
+                    "lineNumber": 263,
+                    "name": "clipDeleted",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 49,
+                    "lineNumber": 264,
+                    "name": "documentClosed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame_position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pathInfo",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "addToProject",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "useSourceProfile",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 50,
+                    "lineNumber": 265,
+                    "name": "extractFrameToFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame_position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pathInfo",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "addToProject",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 51,
+                    "isCloned": true,
+                    "lineNumber": 265,
+                    "name": "extractFrameToFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame_position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pathInfo",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 52,
+                    "isCloned": true,
+                    "lineNumber": 265,
+                    "name": "extractFrameToFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 53,
+                    "lineNumber": 268,
+                    "name": "updateClipName",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "monitorproxy.h",
+    "outputRevision": 69
+}

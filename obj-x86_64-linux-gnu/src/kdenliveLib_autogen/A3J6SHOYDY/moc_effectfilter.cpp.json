@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "EffectFilter",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "EffectFilter",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AssetFilter"
+                }
+            ]
+        }
+    ],
+    "inputFile": "effectfilter.hpp",
+    "outputRevision": 69
+}

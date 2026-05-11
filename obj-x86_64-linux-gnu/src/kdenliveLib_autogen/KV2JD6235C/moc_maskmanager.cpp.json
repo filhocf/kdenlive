@@ -1,0 +1,292 @@
+{
+    "classes": [
+        {
+            "className": "MaskManager",
+            "lineNumber": 21,
+            "object": true,
+            "qualifiedClassName": "MaskManager",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 68,
+                    "name": "maskReady",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "progress",
+                            "type": "int"
+                        },
+                        {
+                            "name": "exportStep",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 69,
+                    "name": "progressUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "progress",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 69,
+                    "name": "progressUpdate",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 34,
+                    "name": "launchSimpleSam",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 35,
+                    "name": "abortPreviewByMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 36,
+                    "name": "prepareMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 37,
+                    "name": "slotOpenFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "autoAdd",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "editMode",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 40,
+                    "name": "initMaskMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "autoAdd",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 8,
+                    "isCloned": true,
+                    "lineNumber": 40,
+                    "name": "initMaskMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "isCloned": true,
+                    "lineNumber": 40,
+                    "name": "initMaskMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "xPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "yPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "extend",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "exclude",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 41,
+                    "name": "addControlPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "xPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "yPos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 42,
+                    "name": "moveControlPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "rect",
+                            "type": "QRect"
+                        },
+                        {
+                            "name": "extend",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 43,
+                    "name": "addControlRect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 44,
+                    "name": "previewMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 45,
+                    "name": "editMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 15,
+                    "lineNumber": 46,
+                    "name": "generateMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 47,
+                    "name": "loadMasks",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 17,
+                    "lineNumber": 48,
+                    "name": "checkModelAvailability",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "lineNumber": 49,
+                    "name": "applyMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 50,
+                    "name": "deleteMask",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 51,
+                    "name": "importMask",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::MaskManage_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "maskmanager.hpp",
+    "outputRevision": 69
+}

@@ -1,0 +1,339 @@
+{
+    "classes": [
+        {
+            "className": "LibraryTree",
+            "lineNumber": 126,
+            "object": true,
+            "qualifiedClassName": "LibraryTree",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QList<QUrl>"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 143,
+                    "name": "moveData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 144,
+                    "name": "importSequence",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "iconPath",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 139,
+                    "name": "slotUpdateThumb",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pix",
+                            "type": "QPixmap"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 140,
+                    "name": "slotUpdateThumb",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QTreeWidget"
+                }
+            ]
+        },
+        {
+            "className": "LibraryWidget",
+            "lineNumber": 151,
+            "object": true,
+            "qualifiedClassName": "LibraryWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QList<QUrl>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 199,
+                    "name": "addProjectClips",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 200,
+                    "name": "thumbReady",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 201,
+                    "name": "enableAddSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QDir"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 202,
+                    "name": "saveTimelineSelection",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 160,
+                    "name": "slotAddToLibrary",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 161,
+                    "name": "slotUpdateLibraryPath",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 164,
+                    "name": "slotAddToProject",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 165,
+                    "name": "slotDeleteFromLibrary",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 166,
+                    "name": "updateActions",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "lineNumber": 167,
+                    "name": "slotAddFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "lineNumber": 168,
+                    "name": "slotOpenFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 169,
+                    "name": "slotRenameItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "QList<QUrl>"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 170,
+                    "name": "slotMoveData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "info",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "dest",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 171,
+                    "name": "slotSaveSequence",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "QTreeWidgetItem*"
+                        },
+                        {
+                            "name": "column",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 172,
+                    "name": "slotItemEdited",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "KJob*"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 173,
+                    "name": "slotDownloadFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "KJob*"
+                        },
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 174,
+                    "name": "slotDownloadProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "KFileItem"
+                        },
+                        {
+                            "name": "pix",
+                            "type": "QPixmap"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 175,
+                    "name": "slotGotPreview",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QUrl"
+                        },
+                        {
+                            "name": "list",
+                            "type": "KFileItemList"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 176,
+                    "name": "slotItemsAdded",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "list",
+                            "type": "KFileItemList"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 177,
+                    "name": "slotItemsDeleted",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 178,
+                    "name": "slotClearAll",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "librarywidget.h",
+    "outputRevision": 69
+}

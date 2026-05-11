@@ -1,0 +1,65 @@
+{
+    "classes": [
+        {
+            "className": "SlideWidget",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "SlideWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 55,
+                    "name": "modified",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 44,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 48,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 51,
+                    "name": "updateValue",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::Wipeval_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "slidewidget.hpp",
+    "outputRevision": 69
+}

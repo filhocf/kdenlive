@@ -1,0 +1,107 @@
+{
+    "classes": [
+        {
+            "className": "PointWidget",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "PointWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 65,
+                    "name": "valueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 68,
+                    "name": "valueChanging",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "QPointF"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 46,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 49,
+                    "name": "slotReset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 52,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "QPointF"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 56,
+                    "name": "slotSetValue",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "pointwidget.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,66 @@
+{
+    "classes": [
+        {
+            "className": "EffectButtonsParamWidget",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "EffectButtonsParamWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 31,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 35,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "checked",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 38,
+                    "name": "buttonClicked",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "state",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 39,
+                    "name": "paramChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "effectbuttonsparamwidget.hpp",
+    "outputRevision": 69
+}

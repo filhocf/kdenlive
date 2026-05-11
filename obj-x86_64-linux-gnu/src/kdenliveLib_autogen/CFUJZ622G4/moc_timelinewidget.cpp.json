@@ -1,0 +1,264 @@
+{
+    "classes": [
+        {
+            "className": "TimelineWidget",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "TimelineWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 124,
+                    "name": "focusProjectMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 125,
+                    "name": "zoneMoved",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "int"
+                        },
+                        {
+                            "name": "zoomOnMouse",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 58,
+                    "name": "slotChangeZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 59,
+                    "name": "slotFitZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 61,
+                    "name": "slotCenterView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 62,
+                    "name": "zoneUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "newZone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 63,
+                    "name": "zoneUpdatedWithUndo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 65,
+                    "name": "updateEffectFavorites",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 67,
+                    "name": "updateTransitionFavorites",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 9,
+                    "lineNumber": 69,
+                    "name": "endDrag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 71,
+                    "name": "startAudioRecord",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 11,
+                    "lineNumber": 72,
+                    "name": "stopAudioRecord",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 74,
+                    "name": "showTargetMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "isCloned": true,
+                    "lineNumber": 74,
+                    "name": "showTargetMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "lineNumber": 76,
+                    "name": "regainFocus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 15,
+                    "lineNumber": 79,
+                    "name": "slotUngrabHack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "QAction*"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 80,
+                    "name": "slotResetContextPos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 81,
+                    "name": "showClipMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 82,
+                    "name": "showMixMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 83,
+                    "name": "showCompositionMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 84,
+                    "name": "showTimelineMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 21,
+                    "lineNumber": 85,
+                    "name": "showRulerMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 22,
+                    "lineNumber": 86,
+                    "name": "showHeaderMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 23,
+                    "lineNumber": 87,
+                    "name": "showSubtitleClipMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 88,
+                    "name": "emitMousePos",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QQuickWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "timelinewidget.h",
+    "outputRevision": 69
+}

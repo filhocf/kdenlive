@@ -1,0 +1,111 @@
+{
+    "classes": [
+        {
+            "className": "SequenceClip",
+            "lineNumber": 43,
+            "object": true,
+            "qualifiedClassName": "SequenceClip",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "producer",
+                            "type": "std::shared_ptr<Mlt::Producer>"
+                        },
+                        {
+                            "name": "generateThumb",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "clearTrackProducers",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 98,
+                    "name": "setProducer",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "producer",
+                            "type": "std::shared_ptr<Mlt::Producer>"
+                        },
+                        {
+                            "name": "generateThumb",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "setProducer",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "producer",
+                            "type": "std::shared_ptr<Mlt::Producer>"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "setProducer",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "properties",
+                            "type": "QMap<QString,QString>"
+                        },
+                        {
+                            "name": "refreshPanel",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 99,
+                    "name": "setProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "properties",
+                            "type": "QMap<QString,QString>"
+                        }
+                    ],
+                    "index": 4,
+                    "isCloned": true,
+                    "lineNumber": 99,
+                    "name": "setProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 102,
+                    "name": "updateAudioSync",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "ProjectClip"
+                }
+            ]
+        }
+    ],
+    "inputFile": "sequenceclip.h",
+    "outputRevision": 69
+}

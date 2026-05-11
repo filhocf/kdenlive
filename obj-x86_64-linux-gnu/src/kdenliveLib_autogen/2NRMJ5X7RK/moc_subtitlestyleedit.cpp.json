@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "SubtitleStyleEdit",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "SubtitleStyleEdit",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::SubtitleStyleEdit_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "subtitlestyleedit.h",
+    "outputRevision": 69
+}

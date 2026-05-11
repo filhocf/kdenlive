@@ -1,0 +1,245 @@
+{
+    "classes": [
+        {
+            "className": "AutomaskHelper",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "AutomaskHelper",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 79,
+                    "name": "showMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 79,
+                    "name": "showMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "progress",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 80,
+                    "name": "updateProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 81,
+                    "name": "samJobFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 82,
+                    "name": "processCrashed",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "maskName",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "maskFile",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 47,
+                    "name": "generateMask",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 48,
+                    "name": "monitorSeek",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "xPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "yPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "extend",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "exclude",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 49,
+                    "name": "addMonitorControlPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "xPos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "yPos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 50,
+                    "name": "moveMonitorControlPoint",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "rect",
+                            "type": "QRect"
+                        },
+                        {
+                            "name": "extend",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 51,
+                    "name": "addMonitorControlRect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 10,
+                    "lineNumber": 52,
+                    "name": "abortJob",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 11,
+                    "lineNumber": 53,
+                    "name": "updateMaskParams",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 12,
+                    "lineNumber": 75,
+                    "name": "generateImage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "sceneType",
+                            "type": "MonitorSceneType"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 76,
+                    "name": "sceneUpdated",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "automaskhelper.hpp",
+    "outputRevision": 69
+}

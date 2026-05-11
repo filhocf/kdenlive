@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "Spectrogram",
+            "lineNumber": 30,
+            "object": true,
+            "qualifiedClassName": "Spectrogram",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 78,
+                    "name": "slotResetMaxFreq",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractAudioScopeWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "spectrogram.h",
+    "outputRevision": 69
+}

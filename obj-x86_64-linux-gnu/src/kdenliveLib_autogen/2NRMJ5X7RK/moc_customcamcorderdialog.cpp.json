@@ -1,0 +1,72 @@
+{
+    "classes": [
+        {
+            "className": "CustomCamcorderDialog",
+            "lineNumber": 21,
+            "object": true,
+            "qualifiedClassName": "CustomCamcorderDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 33,
+                    "name": "slotAddProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 34,
+                    "name": "slotRemoveProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 35,
+                    "name": "slotResetProfiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 36,
+                    "name": "slotSaveProfiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 37,
+                    "name": "validateInput",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "row",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 38,
+                    "name": "updateParams",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::CustomCamcorderProxy_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "customcamcorderdialog.h",
+    "outputRevision": 69
+}

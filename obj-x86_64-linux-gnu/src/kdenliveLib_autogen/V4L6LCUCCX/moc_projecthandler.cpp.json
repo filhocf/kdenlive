@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "ProjectHandler",
+            "lineNumber": 26,
+            "object": true,
+            "qualifiedClassName": "ProjectHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "projecthandler.h",
+    "outputRevision": 69
+}

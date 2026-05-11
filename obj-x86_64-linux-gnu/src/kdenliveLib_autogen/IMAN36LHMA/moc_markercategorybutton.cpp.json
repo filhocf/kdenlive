@@ -1,0 +1,89 @@
+{
+    "classes": [
+        {
+            "className": "MarkerCategoryButton",
+            "lineNumber": 14,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 17,
+                    "name": "allowAll",
+                    "notify": "changed",
+                    "read": "allowAll",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setAllowAll"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 18,
+                    "name": "onlyUsed",
+                    "notify": "changed",
+                    "read": "onlyUsed",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setOnlyUsed"
+                }
+            ],
+            "qualifiedClassName": "MarkerCategoryButton",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 51,
+                    "name": "changed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "categories",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 52,
+                    "name": "categoriesChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ac",
+                            "type": "QAction*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 38,
+                    "name": "categorySelected",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QToolButton"
+                }
+            ]
+        }
+    ],
+    "inputFile": "markercategorybutton.h",
+    "outputRevision": 69
+}

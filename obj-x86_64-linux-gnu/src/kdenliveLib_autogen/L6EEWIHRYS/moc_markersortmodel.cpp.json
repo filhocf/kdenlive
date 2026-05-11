@@ -1,0 +1,79 @@
+{
+    "classes": [
+        {
+            "className": "MarkerSortModel",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "MarkerSortModel",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "filter",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 27,
+                    "name": "slotSetFilters",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 29,
+                    "name": "slotClearSearchFilters",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "filter",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 30,
+                    "name": "slotSetFilterString",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "column",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 31,
+                    "name": "slotSetSortColumn",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "descending",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 32,
+                    "name": "slotSetSortOrder",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSortFilterProxyModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "markersortmodel.h",
+    "outputRevision": 69
+}

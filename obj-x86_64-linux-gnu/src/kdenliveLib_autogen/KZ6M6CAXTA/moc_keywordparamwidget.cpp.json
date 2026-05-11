@@ -1,0 +1,44 @@
+{
+    "classes": [
+        {
+            "className": "KeywordParamWidget",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "KeywordParamWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 30,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 34,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractParamWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::Keywordval_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "keywordparamwidget.hpp",
+    "outputRevision": 69
+}

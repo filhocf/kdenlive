@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "CompositionHandler",
+            "lineNumber": 24,
+            "object": true,
+            "qualifiedClassName": "CompositionHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "compositionhandler.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "OtioExport",
+            "lineNumber": 38,
+            "object": true,
+            "qualifiedClassName": "OtioExport",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 50,
+                    "name": "slotExport",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "otioexport.h",
+    "outputRevision": 69
+}

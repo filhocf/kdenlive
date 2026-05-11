@@ -1,0 +1,4532 @@
+{
+    "classes": [
+        {
+            "className": "TimelineController",
+            "lineNumber": 21,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 91,
+                    "lineNumber": 95,
+                    "name": "editItemDuration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 92,
+                    "lineNumber": 98,
+                    "name": "editTitleClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 93,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "editTitleClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 94,
+                    "lineNumber": 101,
+                    "name": "focusTimelineSequence",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 95,
+                    "lineNumber": 104,
+                    "name": "editAnimationClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 96,
+                    "isCloned": true,
+                    "lineNumber": 104,
+                    "name": "editAnimationClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 97,
+                    "isConst": true,
+                    "lineNumber": 107,
+                    "name": "selectedTrack",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tracks",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "startFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "addToSelect",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "selectBottomCompositions",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "selectSubTitles",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 98,
+                    "lineNumber": 129,
+                    "name": "selectItems",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ids",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 99,
+                    "lineNumber": 132,
+                    "name": "selectItems",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 100,
+                    "lineNumber": 135,
+                    "name": "isInSelection",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "record",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 101,
+                    "lineNumber": 139,
+                    "name": "switchRecording",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 102,
+                    "isCloned": true,
+                    "lineNumber": 139,
+                    "name": "switchRecording",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 103,
+                    "isCloned": true,
+                    "lineNumber": 139,
+                    "name": "switchRecording",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "actionName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 104,
+                    "lineNumber": 142,
+                    "name": "getActionShortcut",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "page",
+                            "type": "int"
+                        },
+                        {
+                            "name": "tab",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 105,
+                    "lineNumber": 152,
+                    "name": "showConfig",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 106,
+                    "isConst": true,
+                    "lineNumber": 156,
+                    "name": "hasActiveTracks",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 107,
+                    "isConst": true,
+                    "lineNumber": 160,
+                    "name": "audioZoomText",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 108,
+                    "isConst": true,
+                    "lineNumber": 164,
+                    "name": "scaleFactor",
+                    "returnType": "double"
+                },
+                {
+                    "access": "public",
+                    "index": 109,
+                    "isConst": true,
+                    "lineNumber": 171,
+                    "name": "duration",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 110,
+                    "isConst": true,
+                    "lineNumber": 172,
+                    "name": "fullDuration",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 111,
+                    "isConst": true,
+                    "lineNumber": 177,
+                    "name": "audioTarget",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "index": 112,
+                    "isConst": true,
+                    "lineNumber": 178,
+                    "name": "lastAudioTarget",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "keep",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 113,
+                    "lineNumber": 179,
+                    "name": "keepAudioTargets",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 114,
+                    "isConst": true,
+                    "lineNumber": 180,
+                    "name": "audioTargetName",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 115,
+                    "isConst": true,
+                    "lineNumber": 181,
+                    "name": "videoTarget",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 116,
+                    "isConst": true,
+                    "lineNumber": 182,
+                    "name": "hasAudioTarget",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 117,
+                    "isConst": true,
+                    "lineNumber": 183,
+                    "name": "clipTargets",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 118,
+                    "isConst": true,
+                    "lineNumber": 184,
+                    "name": "hasVideoTarget",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 119,
+                    "isConst": true,
+                    "lineNumber": 186,
+                    "name": "activeTrack",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 120,
+                    "isConst": true,
+                    "lineNumber": 187,
+                    "name": "trimmingMainClip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 121,
+                    "isConst": true,
+                    "lineNumber": 188,
+                    "name": "videoColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 122,
+                    "isConst": true,
+                    "lineNumber": 189,
+                    "name": "audioColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 123,
+                    "isConst": true,
+                    "lineNumber": 190,
+                    "name": "titleColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 124,
+                    "isConst": true,
+                    "lineNumber": 191,
+                    "name": "imageColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 125,
+                    "isConst": true,
+                    "lineNumber": 192,
+                    "name": "slideshowColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 126,
+                    "isConst": true,
+                    "lineNumber": 193,
+                    "name": "targetColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 127,
+                    "isConst": true,
+                    "lineNumber": 194,
+                    "name": "targetTextColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 128,
+                    "isConst": true,
+                    "lineNumber": 195,
+                    "name": "lockedColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 129,
+                    "isConst": true,
+                    "lineNumber": 196,
+                    "name": "selectionColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 130,
+                    "isConst": true,
+                    "lineNumber": 197,
+                    "name": "groupColor",
+                    "returnType": "QColor"
+                },
+                {
+                    "access": "public",
+                    "index": 131,
+                    "isConst": true,
+                    "lineNumber": 198,
+                    "name": "doubleClickInterval",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "info",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 132,
+                    "isConst": true,
+                    "lineNumber": 199,
+                    "name": "showToolTip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 133,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 199,
+                    "name": "showToolTip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "info",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 134,
+                    "isConst": true,
+                    "lineNumber": 200,
+                    "name": "showKeyBinding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 135,
+                    "isCloned": true,
+                    "isConst": true,
+                    "lineNumber": 200,
+                    "name": "showKeyBinding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 136,
+                    "isConst": true,
+                    "lineNumber": 201,
+                    "name": "showTimelineToolInfo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 137,
+                    "isConst": true,
+                    "lineNumber": 203,
+                    "name": "subtitlesList",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "index": 138,
+                    "lineNumber": 208,
+                    "name": "subtitlesWarningDetails",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 139,
+                    "lineNumber": 223,
+                    "name": "setPosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 140,
+                    "lineNumber": 224,
+                    "name": "ripple",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 141,
+                    "lineNumber": 225,
+                    "name": "scrub",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frames",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 142,
+                    "isConst": true,
+                    "lineNumber": 226,
+                    "name": "timecode",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frames",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 143,
+                    "isConst": true,
+                    "lineNumber": 228,
+                    "name": "simplifiedTC",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "xml",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "refreshView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "useTargets",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 144,
+                    "lineNumber": 236,
+                    "name": "insertClip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "binIds",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "refreshView",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 145,
+                    "lineNumber": 244,
+                    "name": "insertClips",
+                    "returnType": "QList<int>"
+                },
+                {
+                    "access": "public",
+                    "index": 146,
+                    "lineNumber": 245,
+                    "name": "copyItem",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 147,
+                    "lineNumber": 248,
+                    "name": "pasteItem",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 148,
+                    "isCloned": true,
+                    "lineNumber": 248,
+                    "name": "pasteItem",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 149,
+                    "isCloned": true,
+                    "lineNumber": 248,
+                    "name": "pasteItem",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "transitionId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 150,
+                    "lineNumber": 256,
+                    "name": "insertComposition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "transitionId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 151,
+                    "isCloned": true,
+                    "lineNumber": 256,
+                    "name": "insertComposition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "transitionId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 152,
+                    "lineNumber": 262,
+                    "name": "insertNewMix",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 153,
+                    "isConst": true,
+                    "lineNumber": 265,
+                    "name": "isOnCut",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "transitionId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 154,
+                    "lineNumber": 275,
+                    "name": "insertNewCompositionAtPos",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        },
+                        {
+                            "name": "transitionId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 155,
+                    "lineNumber": 276,
+                    "name": "insertNewComposition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 156,
+                    "lineNumber": 280,
+                    "name": "deleteSelectedClips",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 157,
+                    "lineNumber": 282,
+                    "name": "triggerAction",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 158,
+                    "lineNumber": 283,
+                    "name": "actionText",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 159,
+                    "lineNumber": 298,
+                    "name": "beginAddTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 160,
+                    "lineNumber": 301,
+                    "name": "deleteMultipleTracks",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 161,
+                    "lineNumber": 307,
+                    "name": "groupSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 162,
+                    "lineNumber": 310,
+                    "name": "unGroupSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 163,
+                    "isCloned": true,
+                    "lineNumber": 310,
+                    "name": "unGroupSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 164,
+                    "lineNumber": 313,
+                    "name": "editMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 165,
+                    "isCloned": true,
+                    "lineNumber": 313,
+                    "name": "editMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 166,
+                    "isCloned": true,
+                    "lineNumber": 313,
+                    "name": "editMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 167,
+                    "lineNumber": 316,
+                    "name": "addMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 168,
+                    "isCloned": true,
+                    "lineNumber": 316,
+                    "name": "addMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 169,
+                    "isCloned": true,
+                    "lineNumber": 316,
+                    "name": "addMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 170,
+                    "lineNumber": 319,
+                    "name": "addQuickMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 171,
+                    "isCloned": true,
+                    "lineNumber": 319,
+                    "name": "addQuickMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 172,
+                    "isCloned": true,
+                    "lineNumber": 319,
+                    "name": "addQuickMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 173,
+                    "lineNumber": 322,
+                    "name": "deleteMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 174,
+                    "isCloned": true,
+                    "lineNumber": 322,
+                    "name": "deleteMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 175,
+                    "isCloned": true,
+                    "lineNumber": 322,
+                    "name": "deleteMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "newPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 176,
+                    "lineNumber": 330,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 177,
+                    "isCloned": true,
+                    "lineNumber": 330,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 178,
+                    "isCloned": true,
+                    "lineNumber": 330,
+                    "name": "resizeMarker",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 179,
+                    "lineNumber": 333,
+                    "name": "deleteAllMarkers",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 180,
+                    "isCloned": true,
+                    "lineNumber": 333,
+                    "name": "deleteAllMarkers",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 181,
+                    "lineNumber": 336,
+                    "name": "editGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 182,
+                    "isCloned": true,
+                    "lineNumber": 336,
+                    "name": "editGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 183,
+                    "lineNumber": 337,
+                    "name": "moveGuideById",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "mid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 184,
+                    "lineNumber": 338,
+                    "name": "moveGuideWithoutUndo",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pause",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 185,
+                    "lineNumber": 339,
+                    "name": "pauseGuideSorting",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "newPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 186,
+                    "lineNumber": 346,
+                    "name": "resizeGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isStart",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 187,
+                    "isCloned": true,
+                    "lineNumber": 346,
+                    "name": "resizeGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 188,
+                    "isCloned": true,
+                    "lineNumber": 346,
+                    "name": "resizeGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 189,
+                    "lineNumber": 352,
+                    "name": "suggestSnapPoint",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "comment",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 190,
+                    "lineNumber": 358,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "comment",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 191,
+                    "isCloned": true,
+                    "lineNumber": 358,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 192,
+                    "isCloned": true,
+                    "lineNumber": 358,
+                    "name": "createRangeMarkerFromZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "start",
+                            "type": "int"
+                        },
+                        {
+                            "name": "end",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 193,
+                    "lineNumber": 365,
+                    "name": "moveGuidesInRange",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "start",
+                            "type": "int"
+                        },
+                        {
+                            "name": "end",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        },
+                        {
+                            "name": "undo",
+                            "type": "Fun&"
+                        },
+                        {
+                            "name": "redo",
+                            "type": "Fun&"
+                        }
+                    ],
+                    "index": 194,
+                    "lineNumber": 373,
+                    "name": "moveGuidesInRange",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "deleteOnly",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "showGui",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 195,
+                    "lineNumber": 377,
+                    "name": "switchGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "deleteOnly",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 196,
+                    "isCloned": true,
+                    "lineNumber": 377,
+                    "name": "switchGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 197,
+                    "isCloned": true,
+                    "lineNumber": 377,
+                    "name": "switchGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 198,
+                    "isCloned": true,
+                    "lineNumber": 377,
+                    "name": "switchGuide",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 199,
+                    "lineNumber": 380,
+                    "name": "requestRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 200,
+                    "lineNumber": 386,
+                    "name": "showAsset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 201,
+                    "lineNumber": 387,
+                    "name": "showTrackAsset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "height",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 202,
+                    "lineNumber": 390,
+                    "name": "adjustTrackHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "height",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 203,
+                    "lineNumber": 391,
+                    "name": "adjustAllTrackHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "collapse",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "collapsedHeight",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 204,
+                    "lineNumber": 392,
+                    "name": "collapseAllTrackHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 205,
+                    "lineNumber": 396,
+                    "name": "defaultTrackHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 206,
+                    "lineNumber": 398,
+                    "name": "exists",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 207,
+                    "isConst": true,
+                    "lineNumber": 400,
+                    "name": "headerWidth",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "width",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 208,
+                    "lineNumber": 401,
+                    "name": "setHeaderWidth",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "hide",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "allTracks",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 209,
+                    "lineNumber": 404,
+                    "name": "hideTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "hide",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 210,
+                    "isCloned": true,
+                    "lineNumber": 404,
+                    "name": "hideTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "track",
+                            "type": "int"
+                        },
+                        {
+                            "name": "subLayer",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 211,
+                    "lineNumber": 444,
+                    "name": "cutClipUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "track",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 212,
+                    "isCloned": true,
+                    "lineNumber": 444,
+                    "name": "cutClipUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 213,
+                    "isCloned": true,
+                    "lineNumber": 444,
+                    "name": "cutClipUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 214,
+                    "isCloned": true,
+                    "lineNumber": 444,
+                    "name": "cutClipUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 215,
+                    "lineNumber": 447,
+                    "name": "cutAllClipsUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 216,
+                    "isCloned": true,
+                    "lineNumber": 447,
+                    "name": "cutAllClipsUnderCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 217,
+                    "lineNumber": 450,
+                    "name": "requestSpacerStartOperation",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 218,
+                    "isConst": true,
+                    "lineNumber": 453,
+                    "name": "spacerMinPos",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 219,
+                    "isConst": true,
+                    "lineNumber": 454,
+                    "name": "spacerMaxPos",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 220,
+                    "lineNumber": 457,
+                    "name": "spacerSelection",
+                    "returnType": "QList<int>"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ids",
+                            "type": "QList<int>"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 221,
+                    "lineNumber": 460,
+                    "name": "spacerMoveGuides",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ids",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 222,
+                    "lineNumber": 463,
+                    "name": "getGuidePosition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "startPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "affectedTrack",
+                            "type": "int"
+                        },
+                        {
+                            "name": "selectedGuides",
+                            "type": "QList<int>"
+                        },
+                        {
+                            "name": "guideStart",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 223,
+                    "lineNumber": 466,
+                    "name": "requestSpacerEndOperation",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "startPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "affectedTrack",
+                            "type": "int"
+                        },
+                        {
+                            "name": "selectedGuides",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 224,
+                    "isCloned": true,
+                    "lineNumber": 466,
+                    "name": "requestSpacerEndOperation",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "startPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "endPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "affectedTrack",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 225,
+                    "isCloned": true,
+                    "lineNumber": 466,
+                    "name": "requestSpacerEndOperation",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effectId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "initialDuration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 226,
+                    "lineNumber": 469,
+                    "name": "adjustFade",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackPos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 227,
+                    "lineNumber": 471,
+                    "name": "getTrackNameFromMltIndex",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 228,
+                    "lineNumber": 474,
+                    "name": "insertSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 229,
+                    "isCloned": true,
+                    "lineNumber": 474,
+                    "name": "insertSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 230,
+                    "isCloned": true,
+                    "lineNumber": 474,
+                    "name": "insertSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "affectAllTracks",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 231,
+                    "lineNumber": 475,
+                    "name": "removeSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 232,
+                    "isCloned": true,
+                    "lineNumber": 475,
+                    "name": "removeSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 233,
+                    "isCloned": true,
+                    "lineNumber": 475,
+                    "name": "removeSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 234,
+                    "isCloned": true,
+                    "lineNumber": 475,
+                    "name": "removeSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "selection",
+                            "type": "std::unordered_set<int>"
+                        }
+                    ],
+                    "index": 235,
+                    "lineNumber": 484,
+                    "name": "switchEnableState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 236,
+                    "isCloned": true,
+                    "lineNumber": 484,
+                    "name": "switchEnableState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 237,
+                    "lineNumber": 485,
+                    "name": "addCompositionToClip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 238,
+                    "isCloned": true,
+                    "lineNumber": 485,
+                    "name": "addCompositionToClip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 239,
+                    "isCloned": true,
+                    "lineNumber": 485,
+                    "name": "addCompositionToClip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 240,
+                    "lineNumber": 486,
+                    "name": "addEffectToClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 241,
+                    "isCloned": true,
+                    "lineNumber": 486,
+                    "name": "addEffectToClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 242,
+                    "lineNumber": 487,
+                    "name": "setEffectsEnabled",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 243,
+                    "lineNumber": 489,
+                    "name": "requestClipCut",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 244,
+                    "lineNumber": 498,
+                    "name": "setAudioRef",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 245,
+                    "isCloned": true,
+                    "lineNumber": 498,
+                    "name": "setAudioRef",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 246,
+                    "lineNumber": 499,
+                    "name": "alignAudio",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 247,
+                    "isCloned": true,
+                    "lineNumber": 499,
+                    "name": "alignAudio",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 248,
+                    "lineNumber": 500,
+                    "name": "setTimecodeRef",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 249,
+                    "isCloned": true,
+                    "lineNumber": 500,
+                    "name": "setTimecodeRef",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 250,
+                    "lineNumber": 501,
+                    "name": "alignTimecode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 251,
+                    "isCloned": true,
+                    "lineNumber": 501,
+                    "name": "alignTimecode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "droppedFile",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 252,
+                    "lineNumber": 502,
+                    "name": "urlDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "invalidateTimeline",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 253,
+                    "lineNumber": 504,
+                    "name": "endFakeMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 254,
+                    "isConst": true,
+                    "lineNumber": 505,
+                    "name": "getItemMovingTrack",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "targetId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 255,
+                    "lineNumber": 513,
+                    "name": "pasteEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 256,
+                    "isCloned": true,
+                    "lineNumber": 513,
+                    "name": "pasteEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "targetId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 257,
+                    "lineNumber": 514,
+                    "name": "deleteEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 258,
+                    "isCloned": true,
+                    "lineNumber": 514,
+                    "name": "deleteEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 259,
+                    "isConst": true,
+                    "lineNumber": 515,
+                    "name": "fps",
+                    "returnType": "double"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "val",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 260,
+                    "lineNumber": 516,
+                    "name": "addEffectKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 261,
+                    "lineNumber": 517,
+                    "name": "removeEffectKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "oldFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "normalizedValue",
+                            "type": "QVariant"
+                        }
+                    ],
+                    "index": 262,
+                    "lineNumber": 518,
+                    "name": "updateEffectKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "oldFrame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 263,
+                    "isCloned": true,
+                    "lineNumber": 518,
+                    "name": "updateEffectKeyframe",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 264,
+                    "lineNumber": 519,
+                    "name": "hasKeyframeAt",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 265,
+                    "lineNumber": 521,
+                    "name": "switchTrackActive",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 266,
+                    "isCloned": true,
+                    "lineNumber": 521,
+                    "name": "switchTrackActive",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 267,
+                    "isConst": true,
+                    "lineNumber": 542,
+                    "name": "getAvTracksCount",
+                    "returnType": "std::pair<int,int>"
+                },
+                {
+                    "access": "public",
+                    "index": 268,
+                    "isConst": true,
+                    "lineNumber": 562,
+                    "name": "getMousePosInTimeline",
+                    "returnType": "QPoint"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 269,
+                    "lineNumber": 564,
+                    "name": "warpCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "hide",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 270,
+                    "lineNumber": 566,
+                    "name": "hideCursor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 271,
+                    "lineNumber": 570,
+                    "name": "getMousePos",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 272,
+                    "lineNumber": 574,
+                    "name": "getMouseTrack",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 273,
+                    "lineNumber": 578,
+                    "name": "getFreeSpace",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "addToSelection",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 274,
+                    "lineNumber": 606,
+                    "name": "requestStartTrimmingMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "addToSelection",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 275,
+                    "isCloned": true,
+                    "lineNumber": 606,
+                    "name": "requestStartTrimmingMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 276,
+                    "isCloned": true,
+                    "lineNumber": 606,
+                    "name": "requestStartTrimmingMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 277,
+                    "isCloned": true,
+                    "lineNumber": 606,
+                    "name": "requestStartTrimmingMode",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 278,
+                    "lineNumber": 607,
+                    "name": "requestEndTrimmingMode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 279,
+                    "lineNumber": 608,
+                    "name": "slipPosChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 280,
+                    "lineNumber": 609,
+                    "name": "ripplePosChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "allowSingleResize",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 281,
+                    "lineNumber": 612,
+                    "name": "requestItemRippleResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 282,
+                    "isCloned": true,
+                    "lineNumber": 612,
+                    "name": "requestItemRippleResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 283,
+                    "isCloned": true,
+                    "lineNumber": 612,
+                    "name": "requestItemRippleResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 284,
+                    "isCloned": true,
+                    "lineNumber": 612,
+                    "name": "requestItemRippleResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "speed",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 285,
+                    "lineNumber": 639,
+                    "name": "changeItemSpeed",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 286,
+                    "lineNumber": 649,
+                    "name": "insertClipZone",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "assetId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "isTransition",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 287,
+                    "lineNumber": 663,
+                    "name": "getAssetName",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 288,
+                    "lineNumber": 665,
+                    "name": "grabCurrent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 289,
+                    "lineNumber": 679,
+                    "name": "showMasterEffects",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "delta",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 290,
+                    "lineNumber": 701,
+                    "name": "mixClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 291,
+                    "isCloned": true,
+                    "lineNumber": 701,
+                    "name": "mixClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 292,
+                    "isCloned": true,
+                    "lineNumber": 701,
+                    "name": "mixClip",
+                    "returnType": "void"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 26,
+                    "name": "selection",
+                    "notify": "selectionChanged",
+                    "read": "selection",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QList<int>",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
+                    "lineNumber": 27,
+                    "name": "selectedMix",
+                    "notify": "selectedMixChanged",
+                    "read": "selectedMix",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 2,
+                    "lineNumber": 30,
+                    "name": "scaleFactor",
+                    "notify": "scaleFactorChanged",
+                    "read": "scaleFactor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "double",
+                    "user": false,
+                    "write": "setScaleFactor"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 3,
+                    "lineNumber": 33,
+                    "name": "duration",
+                    "notify": "durationChanged",
+                    "read": "duration",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 4,
+                    "lineNumber": 34,
+                    "name": "fullDuration",
+                    "notify": "durationChanged",
+                    "read": "fullDuration",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 5,
+                    "lineNumber": 35,
+                    "name": "zoneIn",
+                    "notify": "zoneChanged",
+                    "read": "zoneIn",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setZoneIn"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 6,
+                    "lineNumber": 36,
+                    "name": "zoneOut",
+                    "notify": "zoneChanged",
+                    "read": "zoneOut",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setZoneOut"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 7,
+                    "lineNumber": 37,
+                    "name": "ripple",
+                    "notify": "rippleChanged",
+                    "read": "ripple",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 8,
+                    "lineNumber": 38,
+                    "name": "scrub",
+                    "notify": "scrubChanged",
+                    "read": "scrub",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 9,
+                    "lineNumber": 39,
+                    "name": "dirtyChunks",
+                    "notify": "dirtyChunksChanged",
+                    "read": "dirtyChunks",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 10,
+                    "lineNumber": 40,
+                    "name": "renderedChunks",
+                    "notify": "renderedChunksChanged",
+                    "read": "renderedChunks",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 11,
+                    "lineNumber": 41,
+                    "member": "m_masterEffectZones",
+                    "name": "masterEffectZones",
+                    "notify": "masterZonesChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 12,
+                    "lineNumber": 42,
+                    "name": "workingPreview",
+                    "notify": "workingPreviewChanged",
+                    "read": "workingPreview",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 13,
+                    "lineNumber": 43,
+                    "name": "useRuler",
+                    "notify": "useRulerChanged",
+                    "read": "useRuler",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 14,
+                    "lineNumber": 44,
+                    "name": "activeTrack",
+                    "notify": "activeTrackChanged",
+                    "read": "activeTrack",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setActiveTrack"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 15,
+                    "lineNumber": 45,
+                    "name": "audioZoomText",
+                    "notify": "audioZoomTextChanged",
+                    "read": "audioZoomText",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 16,
+                    "lineNumber": 46,
+                    "name": "activeSubLayer",
+                    "notify": "activeSubLayerChanged",
+                    "read": "activeSubLayer",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setActiveSubLayer"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 17,
+                    "lineNumber": 47,
+                    "name": "subtitlesList",
+                    "notify": "subtitlesListChanged",
+                    "read": "subtitlesList",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 18,
+                    "lineNumber": 48,
+                    "name": "maxSubLayer",
+                    "notify": "maxSubLayerChanged",
+                    "read": "getMaxSubLayer",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setMaxSubLayer"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 19,
+                    "lineNumber": 49,
+                    "name": "audioTarget",
+                    "notify": "audioTargetChanged",
+                    "read": "audioTarget",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 20,
+                    "lineNumber": 50,
+                    "name": "videoTarget",
+                    "notify": "videoTargetChanged",
+                    "read": "videoTarget",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "write": "setVideoTarget"
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 21,
+                    "lineNumber": 52,
+                    "name": "lastAudioTarget",
+                    "notify": "lastAudioTargetChanged",
+                    "read": "lastAudioTarget",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QVariantList",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 22,
+                    "lineNumber": 53,
+                    "member": "m_lastVideoTarget",
+                    "name": "lastVideoTarget",
+                    "notify": "lastVideoTargetChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 23,
+                    "lineNumber": 55,
+                    "name": "hasAudioTarget",
+                    "notify": "hasAudioTargetChanged",
+                    "read": "hasAudioTarget",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 24,
+                    "lineNumber": 56,
+                    "name": "hasVideoTarget",
+                    "notify": "hasVideoTargetChanged",
+                    "read": "hasVideoTarget",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 25,
+                    "lineNumber": 57,
+                    "name": "clipTargets",
+                    "notify": "hasAudioTargetChanged",
+                    "read": "clipTargets",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 26,
+                    "lineNumber": 58,
+                    "name": "autoScroll",
+                    "notify": "autoScrollChanged",
+                    "read": "autoScroll",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 27,
+                    "lineNumber": 59,
+                    "name": "videoColor",
+                    "notify": "colorsChanged",
+                    "read": "videoColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 28,
+                    "lineNumber": 60,
+                    "name": "audioColor",
+                    "notify": "colorsChanged",
+                    "read": "audioColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 29,
+                    "lineNumber": 61,
+                    "name": "titleColor",
+                    "notify": "colorsChanged",
+                    "read": "titleColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 30,
+                    "lineNumber": 62,
+                    "name": "imageColor",
+                    "notify": "colorsChanged",
+                    "read": "imageColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 31,
+                    "lineNumber": 63,
+                    "name": "slideshowColor",
+                    "notify": "colorsChanged",
+                    "read": "slideshowColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 32,
+                    "lineNumber": 64,
+                    "name": "targetColor",
+                    "notify": "colorsChanged",
+                    "read": "targetColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 33,
+                    "lineNumber": 65,
+                    "name": "targetTextColor",
+                    "notify": "colorsChanged",
+                    "read": "targetTextColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 34,
+                    "lineNumber": 66,
+                    "name": "lockedColor",
+                    "notify": "colorsChanged",
+                    "read": "lockedColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 35,
+                    "lineNumber": 67,
+                    "name": "selectionColor",
+                    "notify": "colorsChanged",
+                    "read": "selectionColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 36,
+                    "lineNumber": 68,
+                    "name": "groupColor",
+                    "notify": "colorsChanged",
+                    "read": "groupColor",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QColor",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 37,
+                    "lineNumber": 69,
+                    "name": "subtitlesWarning",
+                    "notify": "subtitlesWarningChanged",
+                    "read": "subtitlesWarning",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 38,
+                    "lineNumber": 70,
+                    "name": "subtitlesDisabled",
+                    "notify": "subtitlesDisabledChanged",
+                    "read": "subtitlesDisabled",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 39,
+                    "lineNumber": 71,
+                    "name": "subtitlesLocked",
+                    "notify": "subtitlesLockedChanged",
+                    "read": "subtitlesLocked",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 40,
+                    "lineNumber": 72,
+                    "member": "m_activeSubPosition",
+                    "name": "activeSubPosition",
+                    "notify": "activeSubtitlePositionChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 41,
+                    "lineNumber": 73,
+                    "member": "m_autotrackHeight",
+                    "name": "autotrackHeight",
+                    "notify": "autotrackHeightChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 42,
+                    "lineNumber": 74,
+                    "member": "m_effectZone",
+                    "name": "effectZone",
+                    "notify": "effectZoneChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QPoint",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 43,
+                    "lineNumber": 75,
+                    "name": "trimmingMainClip",
+                    "notify": "trimmingMainClipChanged",
+                    "read": "trimmingMainClip",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 44,
+                    "lineNumber": 76,
+                    "member": "multicamIn",
+                    "name": "multicamIn",
+                    "notify": "multicamInChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 45,
+                    "lineNumber": 77,
+                    "member": "m_timecodeOffset",
+                    "name": "timecodeOffset",
+                    "notify": "timecodeOffsetChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "TimelineController",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 842,
+                    "name": "audioZoomTextChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 843,
+                    "name": "selectionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 844,
+                    "name": "selectedMixChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 845,
+                    "name": "frameFormatChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 846,
+                    "name": "trackHeightChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 847,
+                    "name": "scaleFactorChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 848,
+                    "name": "durationChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 849,
+                    "name": "audioTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 850,
+                    "name": "videoTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 9,
+                    "lineNumber": 851,
+                    "name": "hasAudioTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 10,
+                    "lineNumber": 852,
+                    "name": "hasVideoTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 11,
+                    "lineNumber": 853,
+                    "name": "lastAudioTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 854,
+                    "name": "autoScrollChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 855,
+                    "name": "lastVideoTargetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 856,
+                    "name": "timelineMouseOffsetChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "lineNumber": 857,
+                    "name": "activeTrackChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 16,
+                    "lineNumber": 858,
+                    "name": "activeSubLayerChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 17,
+                    "lineNumber": 859,
+                    "name": "colorsChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 18,
+                    "lineNumber": 860,
+                    "name": "trimmingMainClipChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 19,
+                    "lineNumber": 861,
+                    "name": "rippleChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 862,
+                    "name": "scrubChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 21,
+                    "lineNumber": 863,
+                    "name": "subtitlesWarningChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 22,
+                    "lineNumber": 864,
+                    "name": "multicamInChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 23,
+                    "lineNumber": 865,
+                    "name": "autotrackHeightChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 866,
+                    "name": "seeked",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 25,
+                    "lineNumber": 867,
+                    "name": "zoneChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 26,
+                    "lineNumber": 868,
+                    "name": "subtitlesListChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 27,
+                    "lineNumber": 869,
+                    "name": "maxSubLayerChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 28,
+                    "lineNumber": 870,
+                    "name": "zoneMoved",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        },
+                        {
+                            "type": "std::shared_ptr<AssetParameterModel>"
+                        }
+                    ],
+                    "index": 29,
+                    "lineNumber": 872,
+                    "name": "showTransitionModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "asset",
+                            "type": "std::shared_ptr<AssetParameterModel>"
+                        },
+                        {
+                            "name": "refreshOnly",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 30,
+                    "lineNumber": 874,
+                    "name": "showMixModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipName",
+                            "type": "QString"
+                        },
+                        {
+                            "type": "std::shared_ptr<EffectStackModel>"
+                        },
+                        {
+                            "name": "frameSize",
+                            "type": "QSize"
+                        },
+                        {
+                            "name": "showKeyframes",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 31,
+                    "lineNumber": 875,
+                    "name": "showItemEffectStack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 32,
+                    "lineNumber": 876,
+                    "name": "showSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 33,
+                    "lineNumber": 879,
+                    "name": "dirtyChunksChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 34,
+                    "lineNumber": 880,
+                    "name": "renderedChunksChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 35,
+                    "lineNumber": 881,
+                    "name": "workingPreviewChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 36,
+                    "lineNumber": 882,
+                    "name": "subtitlesDisabledChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 37,
+                    "lineNumber": 883,
+                    "name": "subtitlesLockedChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 38,
+                    "lineNumber": 884,
+                    "name": "useRulerChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "double"
+                        }
+                    ],
+                    "index": 39,
+                    "lineNumber": 885,
+                    "name": "updateZoom",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 40,
+                    "lineNumber": 888,
+                    "name": "timelineClipSelected",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 41,
+                    "lineNumber": 891,
+                    "name": "centerView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 42,
+                    "lineNumber": 892,
+                    "name": "effectZoneChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 43,
+                    "lineNumber": 893,
+                    "name": "masterZonesChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 44,
+                    "lineNumber": 894,
+                    "name": "ungrabHack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 45,
+                    "lineNumber": 895,
+                    "name": "regainFocus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "uuid",
+                            "type": "QUuid"
+                        }
+                    ],
+                    "index": 46,
+                    "lineNumber": 896,
+                    "name": "updateAssetPosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 47,
+                    "lineNumber": 897,
+                    "name": "stopAudioRecord",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 48,
+                    "lineNumber": 898,
+                    "name": "activeSubtitlePositionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 49,
+                    "lineNumber": 901,
+                    "name": "timecodeOffsetChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 50,
+                    "lineNumber": 734,
+                    "name": "updateClipActions",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 51,
+                    "lineNumber": 735,
+                    "name": "resetView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tracks",
+                            "type": "QMap<int,int>"
+                        }
+                    ],
+                    "index": 52,
+                    "lineNumber": 736,
+                    "name": "setAudioTarget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 53,
+                    "lineNumber": 737,
+                    "name": "switchAudioTarget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "track",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 54,
+                    "lineNumber": 738,
+                    "name": "setVideoTarget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "track",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 55,
+                    "lineNumber": 739,
+                    "name": "setActiveTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "effectData",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 56,
+                    "lineNumber": 740,
+                    "name": "addEffectToCurrentClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "disable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 57,
+                    "lineNumber": 742,
+                    "name": "disablePreview",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 58,
+                    "lineNumber": 743,
+                    "name": "invalidateItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 59,
+                    "lineNumber": 744,
+                    "name": "invalidateTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "owner",
+                            "type": "ObjectId"
+                        }
+                    ],
+                    "index": 60,
+                    "lineNumber": 745,
+                    "name": "invalidateMix",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 61,
+                    "lineNumber": 746,
+                    "name": "checkDuration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "refresh",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 62,
+                    "lineNumber": 748,
+                    "name": "slotMultitrackView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 63,
+                    "isCloned": true,
+                    "lineNumber": 748,
+                    "name": "slotMultitrackView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 64,
+                    "isCloned": true,
+                    "lineNumber": 748,
+                    "name": "slotMultitrackView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "notesMode",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 65,
+                    "lineNumber": 750,
+                    "name": "activateTrackAndSelect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 66,
+                    "isCloned": true,
+                    "lineNumber": 750,
+                    "name": "activateTrackAndSelect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "targetDir",
+                            "type": "QDir"
+                        }
+                    ],
+                    "index": 67,
+                    "lineNumber": 752,
+                    "name": "saveTimelineSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 68,
+                    "lineNumber": 754,
+                    "name": "setScrollPos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "align",
+                            "type": "MixAlignment"
+                        },
+                        {
+                            "name": "leftFrames",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 69,
+                    "lineNumber": 756,
+                    "name": "resizeMix",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "align",
+                            "type": "MixAlignment"
+                        }
+                    ],
+                    "index": 70,
+                    "isCloned": true,
+                    "lineNumber": 756,
+                    "name": "resizeMix",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "newZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "withUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 71,
+                    "lineNumber": 758,
+                    "name": "updateZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "newZone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 72,
+                    "isCloned": true,
+                    "lineNumber": 758,
+                    "name": "updateZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "newZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "withUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 73,
+                    "lineNumber": 759,
+                    "name": "updateEffectZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldZone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "newZone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 74,
+                    "isCloned": true,
+                    "lineNumber": 759,
+                    "name": "updateEffectZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 75,
+                    "lineNumber": 760,
+                    "name": "updateTrimmingMode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "topLeft",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "roles",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 76,
+                    "lineNumber": 762,
+                    "name": "checkClipPosition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "timelineHeight",
+                            "type": "int"
+                        },
+                        {
+                            "name": "collapsedHeight",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 77,
+                    "lineNumber": 764,
+                    "name": "autofitTrackHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 78,
+                    "lineNumber": 765,
+                    "name": "subtitlesMenuActivatedAsync",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 79,
+                    "lineNumber": 767,
+                    "name": "subtitlesMenuActivated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 80,
+                    "lineNumber": 769,
+                    "name": "switchFocusClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 81,
+                    "lineNumber": 771,
+                    "name": "enableBuildInTransform",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "page",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 82,
+                    "lineNumber": 773,
+                    "name": "showSubtitleManager",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 83,
+                    "isCloned": true,
+                    "lineNumber": 773,
+                    "name": "showSubtitleManager",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 84,
+                    "lineNumber": 774,
+                    "name": "setTimelineMouseOffset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 85,
+                    "lineNumber": 777,
+                    "name": "updateVideoTarget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 86,
+                    "lineNumber": 778,
+                    "name": "updateAudioTarget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 87,
+                    "lineNumber": 780,
+                    "name": "updateMultiTrack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 88,
+                    "lineNumber": 782,
+                    "name": "slotFlashLock",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 89,
+                    "lineNumber": 783,
+                    "name": "initializePreview",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 90,
+                    "lineNumber": 785,
+                    "name": "loadSubtitleIndex",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "timelinecontroller.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,308 @@
+{
+    "classes": [
+        {
+            "className": "ArchiveWidget",
+            "lineNumber": 31,
+            "object": true,
+            "qualifiedClassName": "ArchiveWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 122,
+                    "name": "archivingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 123,
+                    "name": "archiveProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 124,
+                    "name": "extractingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 125,
+                    "name": "showMessage",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 44,
+                    "name": "slotCheckSpace",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "firstPass",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 45,
+                    "name": "slotStartArchiving",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "isCloned": true,
+                    "lineNumber": 45,
+                    "name": "slotStartArchiving",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "KJob*"
+                        },
+                        {
+                            "name": "finished",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 46,
+                    "name": "slotArchivingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "KJob*"
+                        }
+                    ],
+                    "index": 8,
+                    "isCloned": true,
+                    "lineNumber": 46,
+                    "name": "slotArchivingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 9,
+                    "isCloned": true,
+                    "lineNumber": 46,
+                    "name": "slotArchivingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "KJob*"
+                        },
+                        {
+                            "type": "qulonglong"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 47,
+                    "name": "slotArchivingProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "r",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 48,
+                    "name": "done",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 12,
+                    "lineNumber": 49,
+                    "name": "closeAccepted",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "index": 13,
+                    "lineNumber": 50,
+                    "name": "createArchive",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 51,
+                    "name": "slotArchivingIntProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "result",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "errorString",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 52,
+                    "name": "slotArchivingBoolFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 16,
+                    "lineNumber": 53,
+                    "name": "slotStartExtracting",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 17,
+                    "lineNumber": 54,
+                    "name": "doExtracting",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "lineNumber": 55,
+                    "name": "slotExtractingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 19,
+                    "lineNumber": 56,
+                    "name": "slotExtractProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 20,
+                    "lineNumber": 57,
+                    "name": "openArchiveForExtraction",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "icon",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 58,
+                    "name": "slotDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "success",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 22,
+                    "lineNumber": 59,
+                    "name": "slotJobResult",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "onlyProxy",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 23,
+                    "lineNumber": 60,
+                    "name": "slotProxyOnly",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "onlyTimeline",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 61,
+                    "name": "onlyTimelineItems",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ArchiveWidget_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "archivewidget.h",
+    "outputRevision": 69
+}

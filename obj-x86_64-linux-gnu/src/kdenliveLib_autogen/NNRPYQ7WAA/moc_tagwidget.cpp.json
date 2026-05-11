@@ -1,0 +1,85 @@
+{
+    "classes": [
+        {
+            "className": "DragButton",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "DragButton",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tag",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "add",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 40,
+                    "name": "switchTag",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QToolButton"
+                }
+            ]
+        },
+        {
+            "className": "TagWidget",
+            "lineNumber": 46,
+            "object": true,
+            "qualifiedClassName": "TagWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tag",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "add",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 60,
+                    "name": "switchTag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "oldTags",
+                            "type": "QMap<int,QStringList>"
+                        },
+                        {
+                            "name": "newTags",
+                            "type": "QMap<int,QStringList>"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 61,
+                    "name": "updateProjectTags",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "tagwidget.hpp",
+    "outputRevision": 69
+}

@@ -1,0 +1,67 @@
+{
+    "classes": [
+        {
+            "className": "MarkerDialog",
+            "lineNumber": 27,
+            "object": true,
+            "qualifiedClassName": "MarkerDialog",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 59,
+                    "name": "updateThumb",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 44,
+                    "name": "slotUpdateThumb",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 45,
+                    "name": "slotUpdateDuration",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 46,
+                    "name": "slotUpdateEndTime",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 47,
+                    "name": "slotRangeMarkerToggled",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::MarkerDialog_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "markerdialog.h",
+    "outputRevision": 69
+}

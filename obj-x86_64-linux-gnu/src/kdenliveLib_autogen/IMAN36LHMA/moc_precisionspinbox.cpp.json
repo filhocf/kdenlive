@@ -1,0 +1,48 @@
+{
+    "classes": [
+        {
+            "className": "PrecisionSpinBox",
+            "lineNumber": 14,
+            "object": true,
+            "qualifiedClassName": "PrecisionSpinBox",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 62,
+                    "name": "valueChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 59,
+                    "name": "textChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractSpinBox"
+                }
+            ]
+        }
+    ],
+    "inputFile": "precisionspinbox.h",
+    "outputRevision": 69
+}

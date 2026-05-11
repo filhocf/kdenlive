@@ -1,0 +1,41 @@
+{
+    "classes": [
+        {
+            "className": "DCResolveDialog",
+            "lineNumber": 13,
+            "object": true,
+            "qualifiedClassName": "DCResolveDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "selected",
+                            "type": "QItemSelection"
+                        },
+                        {
+                            "name": "deselected",
+                            "type": "QItemSelection"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 38,
+                    "name": "newSelection",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::MissingClips_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "dcresolvedialog.h",
+    "outputRevision": 69
+}

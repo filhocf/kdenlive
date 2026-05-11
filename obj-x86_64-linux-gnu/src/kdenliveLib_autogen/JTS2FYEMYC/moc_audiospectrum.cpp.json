@@ -1,0 +1,27 @@
+{
+    "classes": [
+        {
+            "className": "AudioSpectrum",
+            "lineNumber": 32,
+            "object": true,
+            "qualifiedClassName": "AudioSpectrum",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 91,
+                    "name": "slotResetMaxFreq",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractAudioScopeWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "audiospectrum.h",
+    "outputRevision": 69
+}

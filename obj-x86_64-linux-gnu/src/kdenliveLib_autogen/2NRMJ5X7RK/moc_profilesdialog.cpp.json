@@ -1,0 +1,117 @@
+{
+    "classes": [
+        {
+            "className": "ProfilesDialog",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "ProfilesDialog",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "currentProfilePath",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 31,
+                    "name": "slotUpdateDisplay",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 31,
+                    "name": "slotUpdateDisplay",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 32,
+                    "name": "slotCreateProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 33,
+                    "name": "slotSaveProfile",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 34,
+                    "name": "slotDeleteProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 35,
+                    "name": "slotSetDefaultProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 36,
+                    "name": "slotProfileEdited",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 38,
+                    "name": "slotAdjustWidth",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 40,
+                    "name": "slotAdjustHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 41,
+                    "name": "slotScanningChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 10,
+                    "lineNumber": 42,
+                    "name": "accept",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 43,
+                    "name": "reject",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                }
+            ]
+        }
+    ],
+    "inputFile": "profilesdialog.h",
+    "outputRevision": 69
+}

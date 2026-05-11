@@ -1,0 +1,442 @@
+{
+    "classes": [
+        {
+            "className": "MySpinBox",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "MySpinBox",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 44,
+                    "name": "resetValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "p",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 45,
+                    "name": "showMenu",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSpinBox"
+                }
+            ]
+        },
+        {
+            "className": "MyDoubleSpinBox",
+            "lineNumber": 48,
+            "object": true,
+            "qualifiedClassName": "MyDoubleSpinBox",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 71,
+                    "name": "resetValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "p",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 72,
+                    "name": "showMenu",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDoubleSpinBox"
+                }
+            ]
+        },
+        {
+            "className": "CustomLabel",
+            "lineNumber": 75,
+            "object": true,
+            "qualifiedClassName": "CustomLabel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "directUpdate",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateWidget",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 104,
+                    "name": "customValueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "directUpdate",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 104,
+                    "name": "customValueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 105,
+                    "name": "setInTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 106,
+                    "name": "resetValue",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSlider"
+                }
+            ]
+        },
+        {
+            "className": "DragValue",
+            "lineNumber": 112,
+            "object": true,
+            "qualifiedClassName": "DragValue",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 183,
+                    "name": "customValueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 183,
+                    "name": "customValueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 183,
+                    "name": "customValueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 184,
+                    "name": "inTimeline",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateWidget",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 177,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 5,
+                    "isCloned": true,
+                    "lineNumber": 177,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 6,
+                    "isCloned": true,
+                    "lineNumber": 177,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 7,
+                    "isCloned": true,
+                    "lineNumber": 177,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateWidget",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 178,
+                    "name": "setValueFromProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        },
+                        {
+                            "name": "final",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "createUndoEntry",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 9,
+                    "isCloned": true,
+                    "lineNumber": 178,
+                    "name": "setValueFromProgress",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 10,
+                    "lineNumber": 180,
+                    "name": "slotReset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 203,
+                    "name": "slotEditingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "mode",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 205,
+                    "name": "slotSetScaleMode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "directUpdate",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 206,
+                    "name": "slotSetDirectUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 207,
+                    "name": "slotShowContextMenu",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 208,
+                    "name": "slotSetValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 209,
+                    "name": "slotSetValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 17,
+                    "lineNumber": 210,
+                    "name": "slotSetInTimeline",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "dragvalue.h",
+    "outputRevision": 69
+}

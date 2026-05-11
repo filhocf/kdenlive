@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "TransitionIconDelegate",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "TransitionIconDelegate",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QStyledItemDelegate"
+                }
+            ]
+        }
+    ],
+    "inputFile": "transitionicondelegate.hpp",
+    "outputRevision": 69
+}

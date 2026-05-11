@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "AssetsHandler",
+            "lineNumber": 28,
+            "object": true,
+            "qualifiedClassName": "AssetsHandler",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                },
+                {
+                    "access": "public",
+                    "name": "IRpcHandler"
+                }
+            ]
+        }
+    ],
+    "inputFile": "assetshandler.h",
+    "outputRevision": 69
+}

@@ -1,0 +1,51 @@
+{
+    "classes": [
+        {
+            "className": "OpenGLVideoWidget",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "OpenGLVideoWidget",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 26,
+                    "name": "initialize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 27,
+                    "name": "renderVideo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "SharedFrame"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 28,
+                    "name": "onFrameDisplayed",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "VideoWidget"
+                },
+                {
+                    "access": "protected",
+                    "name": "QOpenGLFunctions"
+                }
+            ]
+        }
+    ],
+    "inputFile": "openglvideowidget.h",
+    "outputRevision": 69
+}

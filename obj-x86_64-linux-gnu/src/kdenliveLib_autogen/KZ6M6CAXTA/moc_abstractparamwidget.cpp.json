@@ -1,0 +1,112 @@
+{
+    "classes": [
+        {
+            "className": "AbstractParamWidget",
+            "lineNumber": 21,
+            "object": true,
+            "qualifiedClassName": "AbstractParamWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 46,
+                    "name": "valueChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 51,
+                    "name": "disableCurrentFilter",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 53,
+                    "name": "seekToPos",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 3,
+                    "lineNumber": 54,
+                    "name": "updateHeight",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 55,
+                    "name": "activateEffect",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 60,
+                    "name": "slotShowComment",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 64,
+                    "name": "slotRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        },
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 68,
+                    "name": "slotInitMonitor",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "abstractparamwidget.hpp",
+    "outputRevision": 69
+}

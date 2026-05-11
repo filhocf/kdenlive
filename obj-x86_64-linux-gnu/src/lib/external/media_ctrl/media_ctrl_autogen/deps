@@ -1,0 +1,5 @@
+media_ctrl_autogen/timestamp: \
+	/tmp/kdenlive-26.04.0/src/lib/external/media_ctrl/CMakeLists.txt \
+	/tmp/kdenlive-26.04.0/src/lib/external/media_ctrl/mediactrl.c \
+	/tmp/kdenlive-26.04.0/src/lib/external/media_ctrl/mediactrl.h \
+	/usr/bin/cmake

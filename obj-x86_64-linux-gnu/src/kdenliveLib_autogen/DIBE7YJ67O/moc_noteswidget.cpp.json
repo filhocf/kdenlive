@@ -1,0 +1,140 @@
+{
+    "classes": [
+        {
+            "className": "NotesWidget",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "NotesWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 48,
+                    "name": "insertNotesTimecode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 49,
+                    "name": "insertTextNote",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 50,
+                    "name": "seekProject",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        },
+                        {
+                            "name": "bid",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 51,
+                    "name": "reAssign",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        },
+                        {
+                            "name": "bid",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "isCloned": true,
+                    "lineNumber": 51,
+                    "name": "reAssign",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "anchors",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "points",
+                            "type": "QList<QPoint>"
+                        }
+                    ],
+                    "index": 5,
+                    "isCloned": true,
+                    "lineNumber": 51,
+                    "name": "reAssign",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 38,
+                    "name": "createMarkers",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 7,
+                    "lineNumber": 39,
+                    "name": "assignProjectNote",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 40,
+                    "name": "assignProjectNoteToTimelineClip",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QTextEdit"
+                }
+            ]
+        }
+    ],
+    "inputFile": "noteswidget.h",
+    "outputRevision": 69
+}

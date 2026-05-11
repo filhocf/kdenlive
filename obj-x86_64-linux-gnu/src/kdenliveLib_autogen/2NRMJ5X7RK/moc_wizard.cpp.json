@@ -1,0 +1,34 @@
+{
+    "classes": [
+        {
+            "className": "Wizard",
+            "lineNumber": 24,
+            "object": true,
+            "qualifiedClassName": "Wizard",
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 0,
+                    "lineNumber": 54,
+                    "name": "slotCheckMlt",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 1,
+                    "lineNumber": 55,
+                    "name": "slotOpenManual",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWizard"
+                }
+            ]
+        }
+    ],
+    "inputFile": "wizard.h",
+    "outputRevision": 69
+}

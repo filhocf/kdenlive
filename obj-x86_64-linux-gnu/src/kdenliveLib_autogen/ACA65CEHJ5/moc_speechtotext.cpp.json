@@ -1,0 +1,49 @@
+{
+    "classes": [
+        {
+            "className": "SpeechToText",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "SpeechToText",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 39,
+                    "name": "subtitleProgressUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "exitCode",
+                            "type": "int"
+                        },
+                        {
+                            "name": "exitStatus",
+                            "type": "QProcess::ExitStatus"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 40,
+                    "name": "subtitleFinished",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AbstractPythonInterface"
+                }
+            ]
+        }
+    ],
+    "inputFile": "speechtotext.h",
+    "outputRevision": 69
+}

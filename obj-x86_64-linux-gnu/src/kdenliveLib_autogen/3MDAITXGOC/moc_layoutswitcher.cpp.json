@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "LayoutSwitcher",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "LayoutSwitcher",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "layoutName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 28,
+                    "name": "layoutSelected",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "layoutswitcher.h",
+    "outputRevision": 69
+}

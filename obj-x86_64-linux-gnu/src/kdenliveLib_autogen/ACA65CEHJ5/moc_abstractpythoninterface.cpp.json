@@ -1,0 +1,375 @@
+{
+    "classes": [
+        {
+            "className": "AbstractPythonInterface",
+            "lineNumber": 19,
+            "object": true,
+            "qualifiedClassName": "AbstractPythonInterface",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 130,
+                    "name": "setupError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "messageType",
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 131,
+                    "name": "setupMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 131,
+                    "name": "setupMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "versions",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 132,
+                    "name": "checkVersionsResult",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "messages",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 133,
+                    "name": "dependenciesMissing",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 134,
+                    "name": "dependenciesAvailable",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 135,
+                    "name": "proposeUpdate",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "script",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "args",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "message",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 136,
+                    "name": "scriptFeedback",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 137,
+                    "name": "installFeedback",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 138,
+                    "name": "gotPythonSize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "script",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "args",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 139,
+                    "name": "concurrentScriptFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "args",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 140,
+                    "name": "scriptFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 141,
+                    "name": "scriptStarted",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 142,
+                    "name": "abortScript",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "lineNumber": 143,
+                    "name": "venvSetupChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "lineNumber": 144,
+                    "name": "installStatusChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "force",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "async",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 93,
+                    "name": "checkDependencies",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "force",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 17,
+                    "isCloned": true,
+                    "lineNumber": 93,
+                    "name": "checkDependencies",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 18,
+                    "isCloned": true,
+                    "lineNumber": 93,
+                    "name": "checkDependencies",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 19,
+                    "lineNumber": 94,
+                    "name": "checkDependenciesConcurrently",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 95,
+                    "name": "checkVersionsConcurrently",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 21,
+                    "lineNumber": 97,
+                    "name": "installMissingDependencies",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "requestInstall",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "newInstall",
+                            "type": "bool*"
+                        }
+                    ],
+                    "index": 22,
+                    "lineNumber": 98,
+                    "name": "checkSetup",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "requestInstall",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 23,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "checkSetup",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 24,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "checkSetup",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 25,
+                    "lineNumber": 100,
+                    "name": "rebuildVenv",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "PythonDependencyMessage",
+            "lineNumber": 147,
+            "object": true,
+            "qualifiedClassName": "PythonDependencyMessage",
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 154,
+                    "name": "checkAfterInstall",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "messageType",
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 155,
+                    "name": "doShowMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 155,
+                    "name": "doShowMessage",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KMessageWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "abstractpythoninterface.h",
+    "outputRevision": 69
+}

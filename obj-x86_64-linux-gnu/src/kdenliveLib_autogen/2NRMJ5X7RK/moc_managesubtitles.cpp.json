@@ -1,0 +1,187 @@
+{
+    "classes": [
+        {
+            "className": "SideBarDropFilter",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "SideBarDropFilter",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "obj",
+                            "type": "QObject*"
+                        },
+                        {
+                            "name": "event",
+                            "type": "QDropEvent*"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 24,
+                    "name": "drop",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "ManageSubtitles",
+            "lineNumber": 32,
+            "object": true,
+            "qualifiedClassName": "ManageSubtitles",
+            "slots": [
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "item",
+                            "type": "QTreeWidgetItem*"
+                        },
+                        {
+                            "name": "column",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 52,
+                    "name": "updateSubtitle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 53,
+                    "name": "addSubtitleFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 53,
+                    "name": "addSubtitleFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 3,
+                    "lineNumber": 54,
+                    "name": "duplicateFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 55,
+                    "name": "deleteFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 5,
+                    "lineNumber": 56,
+                    "name": "addLayer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 57,
+                    "name": "deleteLayer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 58,
+                    "name": "duplicateLayer",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "global",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 59,
+                    "name": "addStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "global",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 60,
+                    "name": "deleteStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "global",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 61,
+                    "name": "duplicateStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "global",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 62,
+                    "name": "editStyle",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 12,
+                    "lineNumber": 63,
+                    "name": "importSubtitleFile",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ManageSubtitles_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "managesubtitles.h",
+    "outputRevision": 69
+}

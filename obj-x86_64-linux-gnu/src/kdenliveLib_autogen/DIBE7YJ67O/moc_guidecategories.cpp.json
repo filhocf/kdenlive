@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "GuideCategories",
+            "lineNumber": 16,
+            "object": true,
+            "qualifiedClassName": "GuideCategories",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::GuideCategories_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "guidecategories.h",
+    "outputRevision": 69
+}

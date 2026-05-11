@@ -1,0 +1,2129 @@
+{
+    "classes": [
+        {
+            "className": "TimelineModel",
+            "lineNumber": 87,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 17,
+                    "isConst": true,
+                    "lineNumber": 212,
+                    "name": "isAudioTrack",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 18,
+                    "isConst": true,
+                    "lineNumber": 215,
+                    "name": "isSubtitleTrack",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 19,
+                    "isConst": true,
+                    "lineNumber": 225,
+                    "name": "getClipTrackId",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 20,
+                    "isConst": true,
+                    "lineNumber": 232,
+                    "name": "getCompositionTrackId",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "hide",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 235,
+                    "name": "hideComposition",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 22,
+                    "isConst": true,
+                    "lineNumber": 237,
+                    "name": "getItemTrackId",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 23,
+                    "isConst": true,
+                    "lineNumber": 239,
+                    "name": "getCompositionPosition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 24,
+                    "isConst": true,
+                    "lineNumber": 248,
+                    "name": "getItemPosition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 25,
+                    "isConst": true,
+                    "lineNumber": 249,
+                    "name": "getItemFakePosition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 26,
+                    "isConst": true,
+                    "lineNumber": 275,
+                    "name": "isClip",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 27,
+                    "isConst": true,
+                    "lineNumber": 278,
+                    "name": "isComposition",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 28,
+                    "isConst": true,
+                    "lineNumber": 280,
+                    "name": "isSubTitle",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 29,
+                    "isConst": true,
+                    "lineNumber": 283,
+                    "name": "isItem",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 30,
+                    "isConst": true,
+                    "lineNumber": 286,
+                    "name": "isTrack",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 31,
+                    "isConst": true,
+                    "lineNumber": 289,
+                    "name": "isGroup",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 32,
+                    "isConst": true,
+                    "lineNumber": 291,
+                    "name": "isInGroup",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 33,
+                    "isConst": true,
+                    "lineNumber": 306,
+                    "name": "getClipPosition",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effectId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "notify",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 34,
+                    "lineNumber": 307,
+                    "name": "addClipEffect",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effectId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 35,
+                    "isCloned": true,
+                    "lineNumber": 307,
+                    "name": "addClipEffect",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "effectId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 36,
+                    "lineNumber": 308,
+                    "name": "addTrackEffect",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "sourceId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 37,
+                    "lineNumber": 310,
+                    "name": "copyTrackEffect",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 38,
+                    "lineNumber": 315,
+                    "name": "suggestSnapPoint",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 39,
+                    "lineNumber": 318,
+                    "name": "getPreviousTrackId",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 40,
+                    "lineNumber": 320,
+                    "name": "getNextTrackId",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 41,
+                    "isConst": true,
+                    "lineNumber": 325,
+                    "name": "hasClipEndMix",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "lock",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 42,
+                    "lineNumber": 419,
+                    "name": "setTrackLockedState",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "invalidateTimeline",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "revertMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 43,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "invalidateTimeline",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 44,
+                    "isCloned": true,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 45,
+                    "isCloned": true,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 46,
+                    "isCloned": true,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 47,
+                    "isCloned": true,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 48,
+                    "isCloned": true,
+                    "lineNumber": 432,
+                    "name": "requestClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "finalMove",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 49,
+                    "lineNumber": 434,
+                    "name": "requestSubtitleMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "finalMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 50,
+                    "isCloned": true,
+                    "lineNumber": 434,
+                    "name": "requestSubtitleMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 51,
+                    "isCloned": true,
+                    "lineNumber": 434,
+                    "name": "requestSubtitleMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 52,
+                    "isCloned": true,
+                    "lineNumber": 434,
+                    "name": "requestSubtitleMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "layer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 53,
+                    "isCloned": true,
+                    "lineNumber": 434,
+                    "name": "requestSubtitleMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 54,
+                    "lineNumber": 438,
+                    "name": "getPreviousBlank",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "pos",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 55,
+                    "lineNumber": 440,
+                    "name": "getNextBlank",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "allowResize",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 56,
+                    "lineNumber": 451,
+                    "name": "requestCompositionMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 57,
+                    "isCloned": true,
+                    "lineNumber": 451,
+                    "name": "requestCompositionMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 58,
+                    "isCloned": true,
+                    "lineNumber": 451,
+                    "name": "requestCompositionMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 59,
+                    "isCloned": true,
+                    "lineNumber": 451,
+                    "name": "requestCompositionMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 60,
+                    "isCloned": true,
+                    "lineNumber": 451,
+                    "name": "requestCompositionMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "updateView",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "invalidateTimeline",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 61,
+                    "lineNumber": 463,
+                    "name": "requestFakeClipMove",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 62,
+                    "lineNumber": 479,
+                    "name": "suggestItemMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 63,
+                    "isCloned": true,
+                    "lineNumber": 479,
+                    "name": "suggestItemMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 64,
+                    "isCloned": true,
+                    "lineNumber": 479,
+                    "name": "suggestItemMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 65,
+                    "lineNumber": 480,
+                    "name": "suggestClipMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "moveMirrorTracks",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 66,
+                    "isCloned": true,
+                    "lineNumber": 480,
+                    "name": "suggestClipMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 67,
+                    "isCloned": true,
+                    "lineNumber": 480,
+                    "name": "suggestClipMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 68,
+                    "isCloned": true,
+                    "lineNumber": 480,
+                    "name": "suggestClipMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "subId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newLayer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 69,
+                    "lineNumber": 482,
+                    "name": "suggestSubtitleMove",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "subId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "newLayer",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 70,
+                    "isCloned": true,
+                    "lineNumber": 482,
+                    "name": "suggestSubtitleMove",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "allowAdjustDuration",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 71,
+                    "lineNumber": 483,
+                    "name": "suggestCompositionMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "fakeMove",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 72,
+                    "isCloned": true,
+                    "lineNumber": 483,
+                    "name": "suggestCompositionMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 73,
+                    "isCloned": true,
+                    "lineNumber": 483,
+                    "name": "suggestCompositionMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "compoId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "position",
+                            "type": "int"
+                        },
+                        {
+                            "name": "cursorPosition",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 74,
+                    "isCloned": true,
+                    "lineNumber": 483,
+                    "name": "suggestCompositionMove",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "trackId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 75,
+                    "lineNumber": 487,
+                    "name": "adjustFrame",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 76,
+                    "lineNumber": 580,
+                    "name": "requestItemDeletion",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 77,
+                    "isCloned": true,
+                    "lineNumber": 580,
+                    "name": "requestItemDeletion",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 78,
+                    "lineNumber": 608,
+                    "name": "requestGroupDeletion",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 79,
+                    "isCloned": true,
+                    "lineNumber": 608,
+                    "name": "requestGroupDeletion",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "allowSingleResize",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 80,
+                    "lineNumber": 623,
+                    "name": "requestItemResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 81,
+                    "isCloned": true,
+                    "lineNumber": 623,
+                    "name": "requestItemResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 82,
+                    "isCloned": true,
+                    "lineNumber": 623,
+                    "name": "requestItemResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 83,
+                    "isCloned": true,
+                    "lineNumber": 623,
+                    "name": "requestItemResize",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "allowSingleResize",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 84,
+                    "lineNumber": 643,
+                    "name": "requestClipSlip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 85,
+                    "isCloned": true,
+                    "lineNumber": 643,
+                    "name": "requestClipSlip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 86,
+                    "isCloned": true,
+                    "lineNumber": 643,
+                    "name": "requestClipSlip",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "offset",
+                            "type": "int"
+                        },
+                        {
+                            "name": "logUndo",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 87,
+                    "lineNumber": 653,
+                    "name": "requestSlipSelection",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 88,
+                    "isConst": true,
+                    "lineNumber": 656,
+                    "name": "hasMultipleSelection",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 89,
+                    "lineNumber": 659,
+                    "name": "requestItemSpeedChange",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 90,
+                    "lineNumber": 661,
+                    "name": "getGroupData",
+                    "returnType": "QVariantList"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "startPosList",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "endPosList",
+                            "type": "QVariantList"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 91,
+                    "lineNumber": 662,
+                    "name": "processGroupResize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "size",
+                            "type": "int"
+                        },
+                        {
+                            "name": "right",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "snapDistance",
+                            "type": "int"
+                        },
+                        {
+                            "name": "allowSingleResize",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "speed",
+                            "type": "double"
+                        }
+                    ],
+                    "index": 92,
+                    "lineNumber": 664,
+                    "name": "requestClipResizeAndTimeWarp",
+                    "returnType": "int"
+                },
+                {
+                    "access": "public",
+                    "index": 93,
+                    "isConst": true,
+                    "lineNumber": 865,
+                    "name": "normalEdit",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "speed",
+                            "type": "double"
+                        },
+                        {
+                            "name": "pitchCompensate",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "changeDuration",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 94,
+                    "lineNumber": 878,
+                    "name": "requestClipTimeWarp",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "onDeletion",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 95,
+                    "lineNumber": 897,
+                    "name": "requestClearSelection",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "index": 96,
+                    "isCloned": true,
+                    "lineNumber": 897,
+                    "name": "requestClearSelection",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 97,
+                    "lineNumber": 909,
+                    "name": "requestMixSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clear",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "singleSelect",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 98,
+                    "lineNumber": 914,
+                    "name": "requestAddToSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        },
+                        {
+                            "name": "clear",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 99,
+                    "isCloned": true,
+                    "lineNumber": 914,
+                    "name": "requestAddToSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 100,
+                    "isCloned": true,
+                    "lineNumber": 914,
+                    "name": "requestAddToSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "itemId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 101,
+                    "lineNumber": 917,
+                    "name": "requestRemoveFromSelection",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "duration",
+                            "type": "int"
+                        },
+                        {
+                            "name": "singleResize",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 102,
+                    "lineNumber": 933,
+                    "name": "resizeStartMix",
+                    "returnType": "bool"
+                }
+            ],
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 115,
+                    "member": "m_visibleSequenceName",
+                    "name": "visibleSequenceName",
+                    "notify": "visibleSequenceNameChanged",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "QString",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "TimelineModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 1049,
+                    "name": "requestClearAssetView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "lineNumber": 1050,
+                    "name": "requestMonitorRefresh",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "isAudio",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 1052,
+                    "name": "invalidateZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "isCloned": true,
+                    "lineNumber": 1052,
+                    "name": "invalidateZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 1053,
+                    "name": "invalidateAudioZone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "uuid",
+                            "type": "QUuid"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 1055,
+                    "name": "durationUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 1058,
+                    "name": "selectionChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "asset",
+                            "type": "std::shared_ptr<AssetParameterModel>"
+                        },
+                        {
+                            "name": "refreshOnly",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 1060,
+                    "name": "selectedMixChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        },
+                        {
+                            "name": "asset",
+                            "type": "std::shared_ptr<AssetParameterModel>"
+                        }
+                    ],
+                    "index": 8,
+                    "isCloned": true,
+                    "lineNumber": 1060,
+                    "name": "selectedMixChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 1062,
+                    "name": "checkTrackDeletion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "cid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 1064,
+                    "name": "checkItemDeletion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tid",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 11,
+                    "lineNumber": 1066,
+                    "name": "flashLock",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 1068,
+                    "name": "highlightSub",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 13,
+                    "lineNumber": 1070,
+                    "name": "visibleSequenceNameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 14,
+                    "lineNumber": 1072,
+                    "name": "connectPreviewManager",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 15,
+                    "lineNumber": 1074,
+                    "name": "refreshClipActions",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 16,
+                    "lineNumber": 1076,
+                    "name": "selectionModeChanged",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractItemModel_shared_from_this<TimelineModel>"
+                }
+            ]
+        }
+    ],
+    "inputFile": "timelinemodel.hpp",
+    "outputRevision": 69
+}

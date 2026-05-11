@@ -1,7 +1,6 @@
 # SPDX-FileCopyrightText: 2007 Kdenlive contributors
 # SPDX-License-Identifier: GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 
-
 ### Find packages files
 if(WIN32)
     set(MLT_MELTBIN "melt.exe")
@@ -105,9 +104,6 @@ file(GLOB kdenlive_UIS "ui/*.ui")
 ki18n_wrap_ui(kdenlive_UIS ${kdenlive_UIS})
 
 add_library(kdenliveLib STATIC ${kdenlive_SRCS} ${kdenlive_UIS} definitions.h lib/localeHandling.cpp lib/localeHandling.h)
-if(ENABLE_RPC)
-    target_compile_definitions(kdenliveLib PRIVATE -DENABLE_RPC)
-endif()
 
 kconfig_target_kcfg_file(kdenliveLib
     FILE kdenlivesettings.kcfg
@@ -235,9 +231,6 @@ target_include_directories(kdenliveLib PRIVATE
 # (to avoid breaking builds when KDE and/or Qt are installed to different
 # prefixes).
 target_link_libraries(kdenliveLib PUBLIC
-if(ENABLE_RPC)
-    target_link_libraries(kdenliveLib PUBLIC Qt6::WebSockets)
-endif()
     KF${KF_MAJOR}::I18n
     KF${KF_MAJOR}::WidgetsAddons
     KF${KF_MAJOR}::Archive
@@ -271,9 +264,6 @@ if(KF6_VERSION VERSION_GREATER_EQUAL "6.8.0")
 endif()
 
 target_link_libraries(kdenliveLib PUBLIC
-if(ENABLE_RPC)
-    target_link_libraries(kdenliveLib PUBLIC Qt6::WebSockets)
-endif()
     Qt${QT_MAJOR_VERSION}::Svg
     Qt${QT_MAJOR_VERSION}::Quick
     Qt${QT_MAJOR_VERSION}::QuickControls2
@@ -287,14 +277,8 @@ endif()
 )
 
 target_link_libraries(kdenliveLib PUBLIC KDAB::kddockwidgets)
-if(ENABLE_RPC)
-    target_link_libraries(kdenliveLib PUBLIC Qt6::WebSockets)
-endif()
 
 target_link_libraries(kdenliveLib PUBLIC FFmpeg::FFmpeg)
-if(ENABLE_RPC)
-    target_link_libraries(kdenliveLib PUBLIC Qt6::WebSockets)
-endif()
 
 if(WIN32)
     target_link_libraries(kdenliveLib PUBLIC d3d11 d3dcompiler)
@@ -347,7 +331,6 @@ endif()
 if(APPLE)
     set_target_properties(kdenlive PROPERTIES MACOSX_BUNDLE ON)
 endif()
-
 
 if(NOT USE_DBUS)
     target_compile_definitions(kdenliveLib PRIVATE -DNODBUS)

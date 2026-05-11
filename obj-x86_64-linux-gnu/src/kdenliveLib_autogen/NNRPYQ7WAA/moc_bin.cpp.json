@@ -1,0 +1,2083 @@
+{
+    "classes": [
+        {
+            "className": "MyListView",
+            "lineNumber": 70,
+            "object": true,
+            "qualifiedClassName": "MyListView",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 87,
+                    "name": "focusView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "PlaylistState::ClipState"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 88,
+                    "name": "updateDragMode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "storeFrame",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 89,
+                    "name": "displayBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "isCloned": true,
+                    "lineNumber": 89,
+                    "name": "displayBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "indexes",
+                            "type": "QModelIndexList"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 90,
+                    "name": "performDrag",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QListView"
+                }
+            ]
+        },
+        {
+            "className": "MyTreeView",
+            "lineNumber": 103,
+            "object": true,
+            "properties": [
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "lineNumber": 106,
+                    "name": "editing",
+                    "notify": "editingChanged",
+                    "read": "isEditing",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "bool",
+                    "user": false,
+                    "write": "setEditing"
+                }
+            ],
+            "qualifiedClassName": "MyTreeView",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 134,
+                    "name": "focusView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "type",
+                            "type": "PlaylistState::ClipState"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 135,
+                    "name": "updateDragMode",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "storeFrame",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 136,
+                    "name": "displayBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "isCloned": true,
+                    "lineNumber": 136,
+                    "name": "displayBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 4,
+                    "lineNumber": 137,
+                    "name": "processDragEnd",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 5,
+                    "lineNumber": 138,
+                    "name": "selectCurrent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 139,
+                    "name": "editingChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "indexes",
+                            "type": "QModelIndexList"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 140,
+                    "name": "performDrag",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "editor",
+                            "type": "QWidget*"
+                        },
+                        {
+                            "name": "hint",
+                            "type": "QAbstractItemDelegate::EndEditHint"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 122,
+                    "name": "closeEditor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "protected",
+                    "arguments": [
+                        {
+                            "name": "editor",
+                            "type": "QObject*"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 123,
+                    "name": "editorDestroyed",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QTreeView"
+                }
+            ]
+        },
+        {
+            "className": "SmallJobLabel",
+            "lineNumber": 147,
+            "object": true,
+            "qualifiedClassName": "SmallJobLabel",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "jobCount",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 163,
+                    "name": "slotSetJobCount",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "qreal"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 166,
+                    "name": "slotTimeLineChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 2,
+                    "lineNumber": 167,
+                    "name": "slotTimeLineFinished",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QPushButton"
+                }
+            ]
+        },
+        {
+            "className": "LineEventEater",
+            "lineNumber": 174,
+            "object": true,
+            "qualifiedClassName": "LineEventEater",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 184,
+                    "name": "clearSearchLine",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 185,
+                    "name": "showClearButton",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        },
+        {
+            "className": "Bin",
+            "lineNumber": 192,
+            "object": true,
+            "qualifiedClassName": "Bin",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "std::shared_ptr<AbstractProjectItem>"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 678,
+                    "name": "itemUpdated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 679,
+                    "name": "producerReady",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "folderId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "parentId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldParentId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "folderName",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 681,
+                    "name": "storeFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "stringMap"
+                        },
+                        {
+                            "type": "stringMap"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 682,
+                    "name": "gotFilterJobResults",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "forceRefresh",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 683,
+                    "name": "requestShowClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 5,
+                    "isCloned": true,
+                    "lineNumber": 683,
+                    "name": "requestShowClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 6,
+                    "lineNumber": 685,
+                    "name": "requestClipShow",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 686,
+                    "name": "displayBinMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 687,
+                    "name": "requesteInvalidRemoval",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 689,
+                    "name": "updateAnalysisData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "c",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "sequenceUuid",
+                            "type": "QUuid"
+                        },
+                        {
+                            "name": "seekFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 690,
+                    "name": "openClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "c",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "sequenceUuid",
+                            "type": "QUuid"
+                        }
+                    ],
+                    "index": 11,
+                    "isCloned": true,
+                    "lineNumber": 690,
+                    "name": "openClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "c",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "isCloned": true,
+                    "lineNumber": 690,
+                    "name": "openClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "c",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 13,
+                    "isCloned": true,
+                    "lineNumber": 690,
+                    "name": "openClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "c",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 14,
+                    "isCloned": true,
+                    "lineNumber": 690,
+                    "name": "openClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        },
+                        {
+                            "name": "ids",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 692,
+                    "name": "findInTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 16,
+                    "isCloned": true,
+                    "lineNumber": 692,
+                    "name": "findInTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "int"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 17,
+                    "lineNumber": 693,
+                    "name": "clipNameChanged",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 18,
+                    "lineNumber": 695,
+                    "name": "refreshPanel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "hasVideo",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "audioStreams",
+                            "type": "QMap<int,QString>"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 697,
+                    "name": "setupTargets",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 20,
+                    "lineNumber": 698,
+                    "name": "requestBinClose",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QUuid"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 21,
+                    "lineNumber": 700,
+                    "name": "updateTabName",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 22,
+                    "lineNumber": 701,
+                    "name": "requestAddClipReset",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "seqs",
+                            "type": "QMap<QUuid,std::pair<int,int>>"
+                        }
+                    ],
+                    "index": 23,
+                    "lineNumber": 703,
+                    "name": "requestUpdateSequences",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "urls",
+                            "type": "QList<QUrl>"
+                        },
+                        {
+                            "name": "parent",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 24,
+                    "lineNumber": 423,
+                    "name": "slotUrlsDropped",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "private",
+                    "index": 25,
+                    "lineNumber": 426,
+                    "name": "slotAddClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 26,
+                    "lineNumber": 428,
+                    "name": "slotReloadClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 27,
+                    "lineNumber": 430,
+                    "name": "slotReplaceClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 28,
+                    "lineNumber": 432,
+                    "name": "slotReplaceClipInTimeline",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 29,
+                    "lineNumber": 434,
+                    "name": "slotSetSorting",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 30,
+                    "lineNumber": 436,
+                    "name": "slotShowColumn",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 31,
+                    "lineNumber": 438,
+                    "name": "ensureCurrent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 32,
+                    "lineNumber": 440,
+                    "name": "slotBack",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "action",
+                            "type": "QAction*"
+                        }
+                    ],
+                    "index": 33,
+                    "lineNumber": 443,
+                    "name": "slotInitView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "size",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 34,
+                    "lineNumber": 444,
+                    "name": "slotSetIconSize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 35,
+                    "lineNumber": 445,
+                    "name": "selectProxyModel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 36,
+                    "lineNumber": 446,
+                    "name": "slotSaveHeaders",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 37,
+                    "lineNumber": 449,
+                    "name": "slotResetInfoMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "errorMessage",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 38,
+                    "lineNumber": 451,
+                    "name": "slotQueryRemoval",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 39,
+                    "lineNumber": 453,
+                    "name": "slotOpenCurrent",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "zoomIn",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 40,
+                    "lineNumber": 454,
+                    "name": "slotZoomView",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 41,
+                    "lineNumber": 456,
+                    "name": "slotGotFocus",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 42,
+                    "lineNumber": 458,
+                    "name": "slotRenameItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 43,
+                    "lineNumber": 459,
+                    "name": "doRefreshPanel",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 44,
+                    "lineNumber": 461,
+                    "name": "slotMessageActionTriggered",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 45,
+                    "lineNumber": 463,
+                    "name": "slotEditClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "show",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 46,
+                    "lineNumber": 467,
+                    "name": "showClearButton",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "storeFrame",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 47,
+                    "lineNumber": 470,
+                    "name": "showBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 48,
+                    "isCloned": true,
+                    "lineNumber": 470,
+                    "name": "showBinFrame",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "tag",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "add",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 49,
+                    "lineNumber": 473,
+                    "name": "switchTag",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "previousTags",
+                            "type": "QMap<int,QStringList>"
+                        },
+                        {
+                            "name": "tags",
+                            "type": "QMap<int,QStringList>"
+                        }
+                    ],
+                    "index": 50,
+                    "lineNumber": 476,
+                    "name": "updateTags",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "tagsCount",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 51,
+                    "lineNumber": 477,
+                    "name": "rebuildFilters",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "allClips",
+                            "type": "QList<QString>"
+                        },
+                        {
+                            "name": "tag",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "add",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 52,
+                    "lineNumber": 480,
+                    "name": "editTags",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 53,
+                    "lineNumber": 482,
+                    "name": "updateClipsCount",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 54,
+                    "lineNumber": 484,
+                    "name": "updateTimelineOccurrences",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 55,
+                    "lineNumber": 486,
+                    "name": "setDefaultSequenceFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "enable",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 56,
+                    "lineNumber": 488,
+                    "name": "setDefaultAudioCaptureFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "fromFilterButton",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 57,
+                    "lineNumber": 490,
+                    "name": "slotApplyFilters",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 58,
+                    "isCloned": true,
+                    "lineNumber": 490,
+                    "name": "slotApplyFilters",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 59,
+                    "lineNumber": 492,
+                    "name": "slotOpenNewBin",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "uuid",
+                            "type": "QUuid"
+                        },
+                        {
+                            "name": "seekFrame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 60,
+                    "lineNumber": 494,
+                    "name": "openClipInMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        },
+                        {
+                            "name": "uuid",
+                            "type": "QUuid"
+                        }
+                    ],
+                    "index": 61,
+                    "isCloned": true,
+                    "lineNumber": 494,
+                    "name": "openClipInMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        },
+                        {
+                            "name": "out",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 62,
+                    "isCloned": true,
+                    "lineNumber": 494,
+                    "name": "openClipInMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "in",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 63,
+                    "isCloned": true,
+                    "lineNumber": 494,
+                    "name": "openClipInMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 64,
+                    "isCloned": true,
+                    "lineNumber": 494,
+                    "name": "openClipInMonitor",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "indexes",
+                            "type": "QModelIndexList"
+                        }
+                    ],
+                    "index": 65,
+                    "lineNumber": 496,
+                    "name": "performDrag",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "replace",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "errorMessage",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 66,
+                    "lineNumber": 500,
+                    "name": "slotRemoveInvalidClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 67,
+                    "lineNumber": 501,
+                    "name": "slotDeleteClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ix",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "pos",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "modifiers",
+                            "type": "uint"
+                        }
+                    ],
+                    "index": 68,
+                    "lineNumber": 502,
+                    "name": "slotItemDoubleClicked",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 69,
+                    "lineNumber": 503,
+                    "name": "slotSwitchClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 70,
+                    "lineNumber": 504,
+                    "name": "slotSwitchClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 71,
+                    "lineNumber": 506,
+                    "name": "slotAddFolder",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 72,
+                    "lineNumber": 507,
+                    "name": "slotCreateProjectClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "oldProps",
+                            "type": "QMap<QString,QString>"
+                        },
+                        {
+                            "name": "newProps",
+                            "type": "QMap<QString,QString>"
+                        }
+                    ],
+                    "index": 73,
+                    "lineNumber": 508,
+                    "name": "slotEditClipCommand",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "filterParams",
+                            "type": "QMap<QString,QString>&"
+                        },
+                        {
+                            "name": "consumerParams",
+                            "type": "QMap<QString,QString>&"
+                        },
+                        {
+                            "name": "extraParams",
+                            "type": "QMap<QString,QString>&"
+                        }
+                    ],
+                    "index": 74,
+                    "lineNumber": 510,
+                    "name": "slotStartFilterJob",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ids",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "parent",
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "name": "dropFromSameSource",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 75,
+                    "lineNumber": 512,
+                    "name": "slotItemDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "effectData",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "parent",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 76,
+                    "lineNumber": 513,
+                    "name": "slotEffectDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "tag",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "parent",
+                            "type": "QModelIndex"
+                        }
+                    ],
+                    "index": 77,
+                    "lineNumber": 514,
+                    "name": "slotTagDropped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "type": "QModelIndex"
+                        },
+                        {
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 78,
+                    "lineNumber": 515,
+                    "name": "slotItemEdited",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 79,
+                    "lineNumber": 517,
+                    "name": "slotOpenClipExtern",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 80,
+                    "lineNumber": 518,
+                    "name": "slotDuplicateClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 81,
+                    "lineNumber": 519,
+                    "name": "slotLocateClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        },
+                        {
+                            "name": "forceRefresh",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 82,
+                    "lineNumber": 520,
+                    "name": "showClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 83,
+                    "isCloned": true,
+                    "lineNumber": 520,
+                    "name": "showClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "key",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "data",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 84,
+                    "lineNumber": 522,
+                    "name": "slotAddClipExtraData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "key",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 85,
+                    "isCloned": true,
+                    "lineNumber": 522,
+                    "name": "slotAddClipExtraData",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "properties",
+                            "type": "QMap<QString,QString>"
+                        },
+                        {
+                            "name": "refreshPropertiesPanel",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 86,
+                    "lineNumber": 523,
+                    "name": "slotUpdateClipProperties",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "ids",
+                            "type": "std::vector<QString>"
+                        },
+                        {
+                            "name": "effectData",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 87,
+                    "lineNumber": 525,
+                    "name": "slotAddEffect",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "command",
+                            "type": "QUndoCommand*"
+                        }
+                    ],
+                    "index": 88,
+                    "lineNumber": 526,
+                    "name": "slotExpandUrl",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 89,
+                    "lineNumber": 528,
+                    "name": "abortOperations",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 90,
+                    "lineNumber": 529,
+                    "name": "doDisplaySimpleMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        },
+                        {
+                            "name": "actions",
+                            "type": "QList<QAction*>"
+                        },
+                        {
+                            "name": "showCloseButton",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "messageCategory",
+                            "type": "BinMessage::BinCategory"
+                        }
+                    ],
+                    "index": 91,
+                    "lineNumber": 530,
+                    "name": "doDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        },
+                        {
+                            "name": "actions",
+                            "type": "QList<QAction*>"
+                        },
+                        {
+                            "name": "showCloseButton",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 92,
+                    "isCloned": true,
+                    "lineNumber": 530,
+                    "name": "doDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        },
+                        {
+                            "name": "actions",
+                            "type": "QList<QAction*>"
+                        }
+                    ],
+                    "index": 93,
+                    "isCloned": true,
+                    "lineNumber": 530,
+                    "name": "doDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        }
+                    ],
+                    "index": 94,
+                    "isCloned": true,
+                    "lineNumber": 530,
+                    "name": "doDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "text",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "type",
+                            "type": "KMessageWidget::MessageType"
+                        },
+                        {
+                            "name": "logInfo",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 95,
+                    "lineNumber": 531,
+                    "name": "doDisplayMessage",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        },
+                        {
+                            "name": "activateMonitor",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 96,
+                    "lineNumber": 533,
+                    "name": "selectClipById",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        },
+                        {
+                            "name": "zone",
+                            "type": "QPoint"
+                        }
+                    ],
+                    "index": 97,
+                    "isCloned": true,
+                    "lineNumber": 533,
+                    "name": "selectClipById",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "frame",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 98,
+                    "isCloned": true,
+                    "lineNumber": 533,
+                    "name": "selectClipById",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 99,
+                    "isCloned": true,
+                    "lineNumber": 533,
+                    "name": "selectClipById",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "urls",
+                            "type": "QList<QUrl>"
+                        },
+                        {
+                            "name": "folderInfo",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 100,
+                    "lineNumber": 534,
+                    "name": "droppedUrls",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "urls",
+                            "type": "QList<QUrl>"
+                        }
+                    ],
+                    "index": 101,
+                    "isCloned": true,
+                    "lineNumber": 534,
+                    "name": "droppedUrls",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 102,
+                    "lineNumber": 536,
+                    "name": "adjustProjectProfileToItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "minimumTracksCount",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 103,
+                    "lineNumber": 541,
+                    "name": "checkProjectAudioTracks",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clip",
+                            "type": "std::shared_ptr<ProjectClip>"
+                        }
+                    ],
+                    "index": 104,
+                    "lineNumber": 542,
+                    "name": "showTitleWidget",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "sourceClipId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "sourceFolder",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "jobId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 105,
+                    "lineNumber": 544,
+                    "name": "addProjectClipInFolder",
+                    "returnType": "bool"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "sourceClipId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "filterId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "params",
+                            "type": "stringMap"
+                        }
+                    ],
+                    "index": 106,
+                    "lineNumber": 546,
+                    "name": "addFilterToClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "binId",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 107,
+                    "lineNumber": 548,
+                    "name": "slotCheckProfile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "info",
+                            "type": "TranscodeSeek::TranscodeInfo"
+                        },
+                        {
+                            "name": "checkProfile",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "suffix",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 108,
+                    "lineNumber": 550,
+                    "name": "requestTranscoding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "info",
+                            "type": "TranscodeSeek::TranscodeInfo"
+                        },
+                        {
+                            "name": "checkProfile",
+                            "type": "bool"
+                        },
+                        {
+                            "name": "suffix",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 109,
+                    "isCloned": true,
+                    "lineNumber": 550,
+                    "name": "requestTranscoding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "info",
+                            "type": "TranscodeSeek::TranscodeInfo"
+                        },
+                        {
+                            "name": "checkProfile",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 110,
+                    "isCloned": true,
+                    "lineNumber": 550,
+                    "name": "requestTranscoding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "forceReplace",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 111,
+                    "lineNumber": 553,
+                    "name": "requestSelectionTranscoding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 112,
+                    "isCloned": true,
+                    "lineNumber": 553,
+                    "name": "requestSelectionTranscoding",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 113,
+                    "lineNumber": 555,
+                    "name": "slotUpdatePalette",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "clipId",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "videoStreams",
+                            "type": "QList<int>"
+                        },
+                        {
+                            "name": "audioStreams",
+                            "type": "QList<int>"
+                        }
+                    ],
+                    "index": 114,
+                    "lineNumber": 557,
+                    "name": "processMultiStream",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 115,
+                    "lineNumber": 559,
+                    "name": "transcodeUsedClips",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        }
+    ],
+    "inputFile": "bin.h",
+    "outputRevision": 69
+}

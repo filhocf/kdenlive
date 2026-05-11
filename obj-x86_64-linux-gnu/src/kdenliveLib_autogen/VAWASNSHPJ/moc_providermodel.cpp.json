@@ -1,0 +1,158 @@
+{
+    "classes": [
+        {
+            "className": "ProviderModel",
+            "lineNumber": 41,
+            "object": true,
+            "qualifiedClassName": "ProviderModel",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "list",
+                            "type": "QList<ResourceItemInfo>&"
+                        },
+                        {
+                            "name": "pageCount",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 96,
+                    "name": "searchDone",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "msg",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 97,
+                    "name": "searchError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "isCloned": true,
+                    "lineNumber": 97,
+                    "name": "searchError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "token",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 98,
+                    "name": "fetchedFiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QStringList"
+                        },
+                        {
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 4,
+                    "isCloned": true,
+                    "lineNumber": 98,
+                    "name": "fetchedFiles",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "token",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 99,
+                    "name": "authenticated",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 100,
+                    "name": "usePreview",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QUrl"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 101,
+                    "name": "authorizeWithBrowser",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "searchText",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "page",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 60,
+                    "name": "slotStartSearch",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "id",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 61,
+                    "name": "slotFetchFiles",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "providermodel.hpp",
+    "outputRevision": 69
+}

@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "WaveformGenerator",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "WaveformGenerator",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "waveformgenerator.h",
+    "outputRevision": 69
+}

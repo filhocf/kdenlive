@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "TransitionFilter",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "TransitionFilter",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "AssetFilter"
+                }
+            ]
+        }
+    ],
+    "inputFile": "transitionfilter.hpp",
+    "outputRevision": 69
+}

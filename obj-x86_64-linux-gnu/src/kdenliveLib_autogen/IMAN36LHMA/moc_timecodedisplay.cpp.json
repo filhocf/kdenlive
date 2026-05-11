@@ -1,0 +1,152 @@
+{
+    "classes": [
+        {
+            "className": "PopupLineEdit",
+            "lineNumber": 15,
+            "object": true,
+            "qualifiedClassName": "PopupLineEdit",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 23,
+                    "name": "focusOuted",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QLineEdit"
+                }
+            ]
+        },
+        {
+            "className": "PopupInput",
+            "lineNumber": 31,
+            "object": true,
+            "qualifiedClassName": "PopupInput",
+            "signals": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "lineNumber": 42,
+                    "name": "editingFinished",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                }
+            ]
+        },
+        {
+            "className": "TimecodeDisplay",
+            "lineNumber": 70,
+            "object": true,
+            "qualifiedClassName": "TimecodeDisplay",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 173,
+                    "name": "timeCodeEditingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "isCloned": true,
+                    "lineNumber": 173,
+                    "name": "timeCodeEditingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 2,
+                    "lineNumber": 174,
+                    "name": "timeCodeUpdated",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 161,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 162,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "value",
+                            "type": "GenTime"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 163,
+                    "name": "setValue",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 166,
+                    "name": "onPopupInputFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 168,
+                    "name": "slotEditingFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 8,
+                    "lineNumber": 170,
+                    "name": "refreshTimeCode",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QAbstractSpinBox"
+                }
+            ]
+        }
+    ],
+    "inputFile": "timecodedisplay.h",
+    "outputRevision": 69
+}

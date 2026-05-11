@@ -1,0 +1,61 @@
+{
+    "classes": [
+        {
+            "className": "ThemeManager",
+            "lineNumber": 17,
+            "object": true,
+            "qualifiedClassName": "ThemeManager",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 40,
+                    "name": "themeChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "dark",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 25,
+                    "name": "switchDarkPalette",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "action",
+                            "type": "QAction*"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 28,
+                    "name": "schemeActionTriggered",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "KColorSchemeManager"
+                }
+            ]
+        }
+    ],
+    "inputFile": "thememanager.h",
+    "outputRevision": 69
+}

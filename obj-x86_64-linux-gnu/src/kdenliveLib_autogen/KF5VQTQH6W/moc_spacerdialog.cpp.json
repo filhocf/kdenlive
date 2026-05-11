@@ -1,0 +1,22 @@
+{
+    "classes": [
+        {
+            "className": "SpacerDialog",
+            "lineNumber": 18,
+            "object": true,
+            "qualifiedClassName": "SpacerDialog",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QDialog"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::SpacerDialog_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "spacerdialog.h",
+    "outputRevision": 69
+}

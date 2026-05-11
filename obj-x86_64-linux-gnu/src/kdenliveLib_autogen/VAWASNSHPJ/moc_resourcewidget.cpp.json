@@ -1,0 +1,306 @@
+{
+    "classes": [
+        {
+            "className": "ResourceWidget",
+            "lineNumber": 43,
+            "object": true,
+            "qualifiedClassName": "ResourceWidget",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QUrl"
+                        },
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 91,
+                    "name": "addClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 1,
+                    "lineNumber": 92,
+                    "name": "addLicenseInfo",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "path",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "title",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 2,
+                    "lineNumber": 93,
+                    "name": "previewClip",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pix",
+                            "type": "QPixmap"
+                        }
+                    ],
+                    "index": 3,
+                    "lineNumber": 94,
+                    "name": "gotPixmap",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "private",
+                    "index": 4,
+                    "lineNumber": 52,
+                    "name": "slotChangeProvider",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 53,
+                    "name": "slotOpenUrl",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 6,
+                    "lineNumber": 54,
+                    "name": "slotStartSearch",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 7,
+                    "lineNumber": 55,
+                    "name": "slotLoadImages",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "url",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "pixmap",
+                            "type": "QPixmap"
+                        }
+                    ],
+                    "index": 8,
+                    "lineNumber": 56,
+                    "name": "slotShowPixmap",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "list",
+                            "type": "QList<ResourceItemInfo>"
+                        },
+                        {
+                            "name": "pageCount",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 9,
+                    "lineNumber": 57,
+                    "name": "slotSearchFinished",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 10,
+                    "lineNumber": 58,
+                    "name": "slotDisplayError",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 11,
+                    "lineNumber": 59,
+                    "name": "slotUpdateCurrentItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "size",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 12,
+                    "lineNumber": 60,
+                    "name": "slotSetIconSize",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 13,
+                    "lineNumber": 61,
+                    "name": "slotPreviewItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "urls",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "labels",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "accessToken",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 62,
+                    "name": "slotChooseVersion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "urls",
+                            "type": "QStringList"
+                        },
+                        {
+                            "name": "labels",
+                            "type": "QStringList"
+                        }
+                    ],
+                    "index": 15,
+                    "isCloned": true,
+                    "lineNumber": 62,
+                    "name": "slotChooseVersion",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "originalUrl",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "accessToken",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 16,
+                    "lineNumber": 63,
+                    "name": "slotSaveItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "originalUrl",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 17,
+                    "isCloned": true,
+                    "lineNumber": 63,
+                    "name": "slotSaveItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 18,
+                    "isCloned": true,
+                    "lineNumber": 63,
+                    "name": "slotSaveItem",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "job",
+                            "type": "KJob*"
+                        }
+                    ],
+                    "index": 19,
+                    "lineNumber": 64,
+                    "name": "slotGotFile",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "arguments": [
+                        {
+                            "name": "accessToken",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 20,
+                    "lineNumber": 65,
+                    "name": "slotAccessTokenReceived",
+                    "returnType": "void"
+                },
+                {
+                    "access": "private",
+                    "index": 21,
+                    "lineNumber": 66,
+                    "name": "abortDownload",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QWidget"
+                },
+                {
+                    "access": "public",
+                    "name": "Ui::ResourceWidget_UI"
+                }
+            ]
+        }
+    ],
+    "inputFile": "resourcewidget.hpp",
+    "outputRevision": 69
+}
